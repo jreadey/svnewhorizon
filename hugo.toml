@@ -1,35 +1,8 @@
 baseURL = 'https://svnewhorizon.space/'
-locale = 'en-us'
-title = 'SV New Horizon'
-description = "John and Rong sailing adventures on a Fountaine Pajot Tanna 47"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 # theme = 'ananke'
 # theme = 'hugo-PaperMod'
-
-[params.profileMode]
-  enabled = true
-  title = "Voyages of New Horizon"
-  subtitle = "Travel adventures on our FP Tanna 47 Catamaran"
-  imageUrl = "images/sv_new_horizon.jpg"  # Path relative to static/ or assets/
-  imageWidth = 120
-  imageHeight = 120
-
-  [[params.profileMode.buttons]]
-    name = "Posts"
-    url = "posts"
-
-  [[params.profileMode.buttons]]
-    name = "Boat"
-    url = "boat"
-
-  [[params.profileMode.buttons]]
-    name = "Location"
-    url = "location"
-
-  [[params.profileMode.buttons]]
-    name = "汉语"
-    url = "chinese"
 
 [params]
   ShowBreadCrumbs = true
@@ -42,20 +15,72 @@ defaultContentLanguageInSubdir = false
   favicon32x32 = "/favicon-32x32.png"
   apple_touch_icon = "/apple-touch-icon.png"
 
-#[languages]
-#  [languages.en]
-#    languageName = "English"
-#    weight = 1
-#    title = "New Horizon Sailing Log"
-#    [languages.en.params]
-#      subtitle = "Sailing the Mediterranean & Beyond"
+[languages]
+  [languages.en]
+    label = "English"
+    locale = "en-us"
+    weight = 1
+    title = "SV New Horizon"
 
-#  [languages.zh]
-#    languageName = "中文"
-#    weight = 2
-#    title = "New Horizon 航海日志"
-#    [languages.zh.params]
-#      subtitle = "地中海及远洋航行日志"
+    [languages.en.params]
+      description = "John and Rong sailing adventures on a Fountaine Pajot Tanna 47"
+
+      [languages.en.params.profileMode]
+        enabled = true
+        title = "Voyages of New Horizon"
+        subtitle = "Travel adventures on our FP Tanna 47 Catamaran"
+        imageUrl = "images/sv_new_horizon.jpg"  # Path relative to static/ or assets/
+        imageWidth = 120
+        imageHeight = 120
+
+        [[languages.en.params.profileMode.buttons]]
+          name = "Posts"
+          url = "posts"
+
+        [[languages.en.params.profileMode.buttons]]
+          name = "Boat"
+          url = "boat"
+
+        [[languages.en.params.profileMode.buttons]]
+          name = "Location"
+          url = "location"
+
+        [[languages.en.params.profileMode.buttons]]
+          name = "汉语"
+          url = "chinese"
+
+  [languages.zh]
+    label = "中文"
+    locale = "zh-cn"
+    weight = 2
+    title = "新视野号"
+
+    [languages.zh.params]
+      description = "John和Rong驾驶Fountaine Pajot Tanna 47双体船的航海冒险"
+
+      [languages.zh.params.profileMode]
+        enabled = true
+        title = "新视野号航行记"
+        subtitle = "我们的 FP Tanna 47 双体船旅行冒险"
+        imageUrl = "images/sv_new_horizon.jpg"  # Path relative to static/ or assets/
+        imageWidth = 120
+        imageHeight = 120
+
+        [[languages.zh.params.profileMode.buttons]]
+          name = "文章"
+          url = "posts"
+
+        [[languages.zh.params.profileMode.buttons]]
+          name = "船"
+          url = "boat"
+
+        [[languages.zh.params.profileMode.buttons]]
+          name = "位置"
+          url = "location"
+
+        [[languages.zh.params.profileMode.buttons]]
+          name = "汉语学习"
+          url = "chinese"
 
 [module]
   [[module.imports]]
