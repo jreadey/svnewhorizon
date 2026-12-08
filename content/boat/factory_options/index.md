@@ -81,7 +81,7 @@ So are we done?  Not by a long shot.  Next we have factory options that are not 
 | Volvo D2 60 engines (2) | $7,520 | upgrade from std D2 50 |
 | Fresh water toilets (3) | $4,311 | less smelly than sea water toilets |
 | Antifouling | $4,043 | ablative antifouling |
-| Radar | $3,573 | mast mounted |
+| Garmin Fantom 18 Radar | $3,573 | mast mounted |
 | Forward scan sonar Garmin PS 51-TH | $3,457 | detect underwater obstructions |
 | On board training | $3,250 | 3 days of coaching |
 | Underwater lighting 2x21W | $3,177 | two rather dim LED lights |
@@ -177,7 +177,7 @@ We are still not done with the Fountaine Pajot options, as there are the *custom
 
 | Item | Cost | Notes |
 |------|-----:|-------|
-| 33KG Rocna Anchor + 100M chain 12mm | $2,950 | over-sized anchor and chain |
+| 33KG Rocna Anchor + 100M chain 12mm + Quick1500 DR4 Windless | $2,950 | over-sized anchor and chain, 1500W Windless |
 | 12V Cafarmo Sirocco Fans (x6) | $2,100 | a big improvement over the standard fans |
 | Miele KM 7464 Cooktop | $2,040 | electric cooktop |
 | Miele H2760 Oven | $2,040 | electric oven |
@@ -223,3 +223,5 @@ In addition to money we paid FP, we worked with Integrel Solutions and Pochan to
 
 
 {{< figure src="IMG_1198.jpg" alt="map" caption="The LG washer/dryer sits in a cabinet in the stbd side" >}}
+
+{{< figure src="IMG_2976.jpg" alt="map" caption="Galley with Miele Oven and induction cooktop" >}}

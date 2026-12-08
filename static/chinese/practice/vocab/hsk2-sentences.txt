@@ -1,0 +1,142 @@
+我早上起床	wǒ zǎoshang qǐchuáng	I get up in the morning.
+我晚上洗衣服	wǒ wǎnshang xǐ yīfu	I wash clothes in the evening.
+去年我很忙	qùnián wǒ hěn máng	Last year I was very busy.
+今天是几日	jīntiān shì jǐ rì	What is today's date?
+现在是什么时间	xiànzài shì shénme shíjiān	What is the time now?
+我们等了一个小时	wǒmen děng le yí gè xiǎoshí	We waited for an hour.
+明天是我的生日	míngtiān shì wǒ de shēngrì	Tomorrow is my birthday.
+今天很晴	jīntiān hěn qíng	Today is very sunny.
+昨天很阴	zuótiān hěn yīn	Yesterday was very cloudy.
+现在在下雪	xiànzài zài xiàxuě	It's snowing now.
+这是一百块钱	zhè shì yì bǎi kuài qián	This is a hundred yuan.
+那是一千块钱	nà shì yì qiān kuài qián	That is a thousand yuan.
+我家有两个孩子	wǒ jiā yǒu liǎng gè háizi	My family has two children.
+我是第一	wǒ shì dìyī	I am first.
+这件衣服很贵	zhè jiàn yīfu hěn guì	This piece of clothing is expensive.
+我去过一次北京	wǒ qùguò yí cì Běijīng	I've been to Beijing once.
+请等一下	qǐng děng yīxià	Please wait a moment.
+我哥哥是老师	wǒ gēge shì lǎoshī	My older brother is a teacher.
+我姐姐很漂亮	wǒ jiějie hěn piàoliang	My older sister is very pretty.
+我弟弟喜欢运动	wǒ dìdi xǐhuan yùndòng	My younger brother likes sports.
+我妹妹在学校	wǒ mèimei zài xuéxiào	My younger sister is at school.
+她的丈夫是医生	tā de zhàngfu shì yīshēng	Her husband is a doctor.
+他的妻子是老师	tā de qīzi shì lǎoshī	His wife is a teacher.
+这个孩子很高兴	zhège háizi hěn gāoxìng	This child is very happy.
+他是男的	tā shì nán de	He is male.
+她是女的	tā shì nǚ de	She is female.
+服务员，谢谢你	fúwùyuán, xièxie nǐ	Waiter, thank you.
+大家好	dàjiā hǎo	Hello everyone.
+您贵姓	nín guìxìng	May I ask your surname?
+它是我的猫	tā shì wǒ de māo	It is my cat.
+我们住在宾馆	wǒmen zhù zài bīnguǎn	We're staying at a hotel.
+这是我的房间	zhè shì wǒ de fángjiān	This is my room.
+请开门	qǐng kāi mén	Please open the door.
+机场在哪儿	jīchǎng zài nǎr	Where is the airport?
+火车站在前面	huǒchēzhàn zài qiánmiàn	The train station is ahead.
+我们坐公共汽车去	wǒmen zuò gōnggòng qìchē qù	We'll go by bus.
+这是去北京的票	zhè shì qù Běijīng de piào	This is a ticket to Beijing.
+去那儿的路很远	qù nàr de lù hěn yuǎn	The road there is very long.
+我在公司工作	wǒ zài gōngsī gōngzuò	I work at a company.
+老师在教室里	lǎoshī zài jiàoshì lǐ	The teacher is in the classroom.
+书在左边	shū zài zuǒbian	The book is on the left.
+杯子在右边	bēizi zài yòubian	The cup is on the right.
+猫在我旁边	māo zài wǒ pángbiān	The cat is next to me.
+狗在外	gǒu zài wài	The dog is outside.
+他往前面走	tā wǎng qiánmiàn zǒu	He walks towards the front.
+我从北京来	wǒ cóng Běijīng lái	I come from Beijing.
+学校离我家很近	xuéxiào lí wǒ jiā hěn jìn	The school is very close to my home.
+商店离医院很远	shāngdiàn lí yīyuàn hěn yuǎn	The store is very far from the hospital.
+我喜欢吃羊肉	wǒ xǐhuan chī yángròu	I like to eat lamb.
+我喜欢吃鸡蛋	wǒ xǐhuan chī jīdàn	I like to eat eggs.
+我喜欢吃鱼	wǒ xǐhuan chī yú	I like to eat fish.
+我喜欢吃面条	wǒ xǐhuan chī miàntiáo	I like to eat noodles.
+西瓜很好吃	xīguā hěn hǎochī	Watermelon is very tasty.
+我想喝牛奶	wǒ xiǎng hē niúnǎi	I want to drink milk.
+我想喝咖啡	wǒ xiǎng hē kāfēi	I want to drink coffee.
+这是我的手机	zhè shì wǒ de shǒujī	This is my phone.
+这是我的手表	zhè shì wǒ de shǒubiǎo	This is my watch.
+我在看报纸	wǒ zài kàn bàozhǐ	I'm reading the newspaper.
+这是我的铅笔	zhè shì wǒ de qiānbǐ	This is my pencil.
+我生病了，要吃药	wǒ shēngbìng le, yào chī yào	I'm sick, I need to take medicine.
+我的身体很好	wǒ de shēntǐ hěn hǎo	My health is very good.
+我的眼睛很漂亮	wǒ de yǎnjing hěn piàoliang	My eyes are very pretty.
+你喜欢什么颜色	nǐ xǐhuan shénme yánsè	What color do you like?
+这件衣服是白的	zhè jiàn yīfu shì bái de	This piece of clothing is white.
+那件衣服是黑的	nà jiàn yīfu shì hēi de	That piece of clothing is black.
+这件衣服是红的	zhè jiàn yīfu shì hóng de	This piece of clothing is red.
+我们今天有课	wǒmen jīntiān yǒu kè	We have class today.
+我不懂这个题	wǒ bù dǒng zhège tí	I don't understand this question.
+明天有考试	míngtiān yǒu kǎoshì	There's an exam tomorrow.
+我有一个问题	wǒ yǒu yí gè wèntí	I have a question.
+这是什么意思	zhè shì shénme yìsi	What does this mean?
+这是什么事情	zhè shì shénme shìqing	What's this matter?
+我明天要上班	wǒ míngtiān yào shàngbān	I have to go to work tomorrow.
+我喜欢运动	wǒ xǐhuan yùndòng	I like sports.
+我喜欢跑步	wǒ xǐhuan pǎobù	I like jogging.
+我喜欢游泳	wǒ xǐhuan yóuyǒng	I like swimming.
+他喜欢打篮球	tā xǐhuan dǎ lánqiú	He likes playing basketball.
+我想跳舞	wǒ xiǎng tiàowǔ	I want to dance.
+她喜欢唱歌	tā xǐhuan chànggē	She likes singing.
+我们一起去旅游	wǒmen yīqǐ qù lǚyóu	Let's travel together.
+这个孩子喜欢玩	zhège háizi xǐhuan wán	This child likes to play.
+我早上七点起床	wǒ zǎoshang qī diǎn qǐchuáng	I get up at 7am.
+我穿新衣服	wǒ chuān xīn yīfu	I wear new clothes.
+我洗衣服	wǒ xǐ yīfu	I wash clothes.
+我很累，想休息	wǒ hěn lèi, xiǎng xiūxi	I'm tired, I want to rest.
+他生病了	tā shēngbìng le	He got sick.
+他笑了	tā xiào le	He laughed.
+请等一下我	qǐng děng yīxià wǒ	Please wait for me a moment.
+我在找我的钱	wǒ zài zhǎo wǒ de qián	I'm looking for my money.
+我们准备好了吗	wǒmen zhǔnbèi hǎo le ma	Are we ready?
+现在开始上课	xiànzài kāishǐ shàngkè	Class starts now.
+电影已经开始了	diànyǐng yǐjīng kāishǐ le	The movie has already started.
+我做完了	wǒ zuò wán le	I've finished doing it.
+我走了	wǒ zǒu le	I'm leaving.
+请进	qǐng jìn	Please come in.
+我现在要出去	wǒ xiànzài yào chūqù	I want to go out now.
+他什么时候到	tā shénme shíhou dào	When will he arrive?
+我送你回家	wǒ sòng nǐ huí jiā	I'll see you home.
+请给我水	qǐng gěi wǒ shuǐ	Please give me water.
+商店在卖衣服	shāngdiàn zài mài yīfu	The store is selling clothes.
+我们在说话	wǒmen zài shuōhuà	We are talking.
+我想问你	wǒ xiǎng wèn nǐ	I want to ask you.
+请告诉我	qǐng gàosu wǒ	Please tell me.
+我介绍我的朋友	wǒ jièshào wǒ de péngyou	I'll introduce my friend.
+谢谢你的帮助	xièxie nǐ de bāngzhù	Thank you for your help.
+我觉得很好	wǒ juéde hěn hǎo	I think it's very good.
+我不知道	wǒ bù zhīdào	I don't know.
+你懂吗	nǐ dǒng ma	Do you understand?
+我要去商店	wǒ yào qù shāngdiàn	I want to go to the store.
+可能明天下雨	kěnéng míngtiān xiàyǔ	It might rain tomorrow.
+我希望你很快乐	wǒ xīwàng nǐ hěn kuàilè	I hope you're very happy.
+让我看	ràng wǒ kàn	Let me take a look.
+我的手机是新的	wǒ de shǒujī shì xīn de	My phone is new.
+这个很贵，那个很便宜	zhège hěn guì, nàge hěn piányi	This one is expensive, that one is cheap.
+他工作很忙	tā gōngzuò hěn máng	His work is busy.
+我很快乐	wǒ hěn kuàilè	I am very happy.
+他走得很快	tā zǒu de hěn kuài	He walks very fast.
+他走得很慢	tā zǒu de hěn màn	He walks very slowly.
+他很高	tā hěn gāo	He is very tall.
+这鱼很长	zhè yú hěn cháng	This fish is very long.
+你说得对	nǐ shuō de duì	You're right.
+这是我的错	zhè shì wǒ de cuò	This is my mistake.
+今天非常热	jīntiān fēicháng rè	Today is extremely hot.
+这是最好的	zhè shì zuì hǎo de	This is the best.
+这真好吃	zhè zhēn hǎochī	This is really tasty.
+我也喜欢	wǒ yě xǐhuan	I like it too.
+我还没去过北京	wǒ hái méi qùguò Běijīng	I still haven't been to Beijing.
+我们就去	wǒmen jiù qù	We'll go right away.
+我再想想	wǒ zài xiǎngxiang	Let me think again.
+我已经知道了	wǒ yǐjīng zhīdào le	I already know.
+别说话	bié shuōhuà	Don't talk.
+每个人都喜欢他	měi gè rén dōu xǐhuan tā	Everyone likes him.
+因为我很忙，所以我没去	yīnwèi wǒ hěn máng, suǒyǐ wǒ méi qù	Because I'm busy, I didn't go.
+虽然很忙，但是我很高兴	suīrán hěn máng, dànshì wǒ hěn gāoxìng	Although I'm busy, I'm very happy.
+你为什么不说话	nǐ wèishénme bù shuōhuà	Why aren't you talking?
+他正在睡觉	tā zhèngzài shuìjiào	He is sleeping right now.
+他正在看书	tā zhèngzài kàn shū	He is reading right now.
+我笑着说	wǒ xiàozhe shuō	I said it while smiling.
+我去过北京	wǒ qùguò Běijīng	I've been to Beijing.
+这个比那个贵	zhège bǐ nàge guì	This one is more expensive than that one.
+好吧	hǎo ba	OK then.
+你去吧	nǐ qù ba	You go then.

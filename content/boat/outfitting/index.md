@@ -101,6 +101,7 @@ We outfitted New Horizon with the following safety items, all purchased in La Ro
 * LED emergency signal light 
 * 6 Type I life jackets (PFD) - we store 2 each in the drawer under the beds
 * 2 Type II life jackets with tethers - more comfortable to wear than the type I, but won't keep you face up if unconscious
+* 6 Sport Type life jackets - not inflatable, but what we'd were going out in the dinghy in rough weather for example
 * EPIRB - Ocean Signal EPIRB3
 * 4 Fire Extinguishers - Type B, one in each cabin and one in saloon
 * 2 Halogen Fire Extinguishers - Engine Room auto deploy Extinguishers
@@ -109,7 +110,7 @@ We outfitted New Horizon with the following safety items, all purchased in La Ro
 * Ditch Bag (actually a re-purposed dry bag)
 * Jacklines - safety lines rigged along the deck that you can clip into (never used!)
 * Rescue Buoy - Plastimo buoy with a line
-* Crash Pump - 220v portable high capacity pump
+* Crash Pump - Einhell 220v portable high capacity pump (300 L/m)
 * Life Raft - 6 person OceanSafety raft stored under helm stairs
 * Medical Kit - first aid kit and medicines (e.g. antibiotics)
 
@@ -158,6 +159,12 @@ We use the VHF mainly for communicating with marinas or bridge operators, but in
 device, your VHF call will reach anyone in range.  So even if say there's no coast guard station around, a nearby boater might hear your distress signal and come to your aid.
 
 For trips to shore, we just use our cell phones.  The T-Mobile plan we have gives unlimited data (albeit at a speed similar to your 1990s dialup modem), so we hadn't had to deal with getting local SIM cards.
+
+One thing about Europe that may surprise americans, is that everyone uses WhatsApp for texts and even voice calls.  Whenever you
+are dealing with a vendor or marina, it will almost always be via WhatsApp.  It's a free app for your phone, so no big deal, but be
+prepared to start using for your messaging needs.
+
+Also, if you are coming from the US, it's useful to have a VPN installed.  Some web sites and streaming services you may have used in the US won't work as expected or (heaven forbid) have content in French.  With a VPN you can fake it like you are in Omaha and not have the web gods be any wiser.
 
 *Appliances*
 

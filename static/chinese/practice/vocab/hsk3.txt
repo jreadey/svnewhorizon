@@ -1,0 +1,300 @@
+分	fēn	minute; point; fen
+刻	kè	quarter (of an hour)
+半	bàn	half
+春	chūn	spring
+夏	xià	summer
+秋	qiū	autumn
+冬	dōng	winter
+季节	jìjié	season
+周末	zhōumò	weekend
+节日	jiérì	festival, holiday
+刚才	gāngcái	just now, a moment ago
+以前	yǐqián	before, in the past; ago
+过去	guòqù	the past; to go over, go past
+最近	zuìjìn	recently, lately
+后来	hòulái	afterwards, later on
+久	jiǔ	for a long time
+一会儿	yīhuìr	a moment, a little while
+过	guò	to pass; to cross; to spend
+刮风	guā fēng	to be windy
+太阳	tàiyáng	sun
+月亮	yuèliang	moon
+树	shù	tree
+草	cǎo	grass
+黄河	huánghé	the Yellow River
+环境	huánjìng	environment, surroundings
+动物	dòngwù	animal
+熊猫	xióngmāo	panda
+马	mǎ	horse
+鸟	niǎo	bird
+奶奶	nǎinai	grandma (father's mother)
+爷爷	yéye	grandpa (father's father)
+叔叔	shūshu	uncle; friendly word for a man
+阿姨	āyí	aunt; friendly word for a woman
+邻居	línjū	neighbour
+客人	kèrén	guest, visitor; customer
+同事	tóngshì	colleague
+经理	jīnglǐ	manager
+校长	xiàozhǎng	head teacher; president
+司机	sījī	driver
+别人	biérén	other people, others
+自己	zìjǐ	oneself; one's own
+关系	guānxi	relationship, connection
+头发	tóufa	hair (on the head)
+脸	liǎn	face
+鼻子	bízi	nose
+嘴	zuǐ	mouth
+耳朵	ěrduo	ear
+脚	jiǎo	foot
+腿	tuǐ	leg
+个子	gèzi	height, build
+长	zhǎng	to grow
+胖	pàng	fat, overweight
+瘦	shòu	thin; to lose weight
+矮	ǎi	short (in height); low
+感冒	gǎnmào	to catch a cold
+发烧	fāshāo	to have a fever
+疼	téng	to hurt, ache; sore
+健康	jiànkāng	health; healthy
+锻炼	duànliàn	to exercise, work out
+洗澡	xǐzǎo	to have a bath or shower
+刷牙	shuāyá	to brush your teeth
+洗手间	xǐshǒujiān	toilet
+打扫	dǎsǎo	to clean, sweep
+冰箱	bīngxiāng	fridge
+空调	kōngtiáo	air conditioning, air conditioner
+灯	dēng	light, lamp
+电梯	diàntī	lift
+楼	lóu	building; floor, storey
+盘子	pánzi	plate, dish
+碗	wǎn	bowl
+筷子	kuàizi	chopsticks
+瓶子	píngzi	bottle, jar, vase
+面包	miànbāo	bread
+蛋糕	dàngāo	cake
+香蕉	xiāngjiāo	banana
+啤酒	píjiǔ	beer
+饮料	yǐnliào	drink (not water)
+菜单	càidān	menu
+新鲜	xīnxiān	fresh
+甜	tián	sweet
+饱	bǎo	full (after eating)
+饿	è	hungry
+渴	kě	thirsty
+衬衫	chènshān	shirt, blouse
+裤子	kùzi	trousers
+裙子	qúnzi	skirt, dress
+帽子	màozi	hat, cap
+皮鞋	píxié	leather shoes
+包	bāo	bag; to wrap
+伞	sǎn	umbrella
+礼物	lǐwù	present, gift
+超市	chāoshì	supermarket
+银行	yínháng	bank
+信用卡	xìnyòngkǎ	credit card
+张	zhāng	measure word for flat things
+只	zhī	measure word for animals; one of a pair
+位	wèi	polite measure word for people
+条	tiáo	measure word for long, thin things
+双	shuāng	pair
+辆	liàng	measure word for vehicles
+段	duàn	section, period; paragraph
+种	zhǒng	kind, type
+口	kǒu	mouth; measure word for family
+层	céng	floor, storey; layer
+米	mǐ	metre; rice
+公斤	gōngjīn	kilogram
+元	yuán	yuan (unit of money)
+角	jiǎo	corner, angle; jiao
+万	wàn	ten thousand
+一共	yīgòng	altogether, in total
+地方	dìfang	place
+城市	chéngshì	city
+国家	guójiā	country
+世界	shìjiè	world
+北方	běifāng	the north
+东	dōng	east
+西	xī	west
+南	nán	south
+附近	fùjìn	nearby; near
+中间	zhōngjiān	middle; between
+街道	jiēdào	street
+公园	gōngyuán	park
+图书馆	túshūguǎn	library
+办公室	bàngōngshì	office
+地铁	dìtiě	underground, metro
+自行车	zìxíngchē	bicycle
+骑	qí	to ride (a bike, a horse)
+船	chuán	boat, ship
+起飞	qǐfēi	to take off (of a plane)
+护照	hùzhào	passport
+行李箱	xínglixiāng	suitcase
+地图	dìtú	map
+照相机	zhàoxiàngjī	camera
+搬	bān	to move (house); to carry
+作业	zuòyè	homework
+复习	fùxí	to revise, review
+练习	liànxí	to practise; exercise
+年级	niánjí	year, grade (at school)
+班	bān	class; shift
+成绩	chéngjì	results, marks, grades
+数学	shùxué	maths
+历史	lìshǐ	history
+中文	zhōngwén	Chinese (language)
+句子	jùzi	sentence
+词典	cídiǎn	dictionary
+黑板	hēibǎn	blackboard
+笔记本	bǐjìběn	notebook; laptop
+水平	shuǐpíng	level, standard
+留学	liúxué	to study abroad
+会议	huìyì	meeting, conference
+请假	qǐngjià	to ask for time off
+电子邮件	diànzǐ yóujiàn	email
+上网	shàngwǎng	to go online
+新闻	xīnwén	news
+节目	jiémù	programme, show
+游戏	yóuxì	game
+音乐	yīnyuè	music
+声音	shēngyīn	sound; voice
+故事	gùshi	story
+照片	zhàopiàn	photo
+文化	wénhuà	culture
+体育	tǐyù	sport; PE
+比赛	bǐsài	match, competition
+爱好	àihào	hobby; to be keen on
+爬山	páshān	to climb a mountain, go hiking
+画	huà	painting, picture; to draw, paint
+聊天	liáotiān	to chat
+害怕	hàipà	to be afraid
+担心	dānxīn	to worry
+着急	zháojí	anxious, worried; in a hurry
+生气	shēngqì	angry; to get angry
+难过	nánguò	sad, upset
+满意	mǎnyì	satisfied, pleased
+放心	fàngxīn	to stop worrying, feel reassured
+关心	guānxīn	to care about, be concerned about
+感兴趣	gǎn xìngqù	to be interested (in)
+愿意	yuànyì	to be willing
+热情	rèqíng	warm, friendly; enthusiasm
+拿	ná	to take, pick up; to hold
+放	fàng	to put, place
+带	dài	to bring, take (along)
+借	jiè	to borrow; to lend
+还	huán	to give back, return
+换	huàn	to change, exchange
+用	yòng	to use
+接	jiē	to pick up; to answer; to catch
+发	fā	to send; to hand out
+关	guān	to close; to turn off
+花	huā	to spend (money, time); flower
+见面	jiànmiàn	to meet, see each other
+遇到	yùdào	to run into, come across
+参加	cānjiā	to take part in, attend
+帮忙	bāngmáng	to help, give a hand
+照顾	zhàogù	to look after, take care of
+欢迎	huānyíng	to welcome; welcome
+离开	líkāi	to leave
+迟到	chídào	to be late
+结婚	jiéhūn	to get married
+经过	jīngguò	to pass by, go through
+站	zhàn	to stand; station, stop
+哭	kū	to cry
+试	shì	to try
+检查	jiǎnchá	to check, examine
+小心	xiǎoxīn	to be careful; careful
+认为	rènwéi	to think, believe (an opinion)
+相信	xiāngxìn	to believe; to trust
+了解	liǎojiě	to know well, understand; to find out about
+明白	míngbai	to understand; clear
+发现	fāxiàn	to find, discover
+注意	zhùyì	to pay attention to; to notice
+记得	jìde	to remember
+忘记	wàngjì	to forget
+决定	juédìng	to decide; decision
+打算	dǎsuàn	to plan, intend; plan
+选择	xuǎnzé	to choose; choice
+同意	tóngyì	to agree
+解决	jiějué	to solve, sort out
+办法	bànfǎ	way, method
+机会	jīhuì	chance, opportunity
+教	jiāo	to teach
+讲	jiǎng	to tell (a story); to speak; to explain
+回答	huídá	to answer; answer
+习惯	xíguàn	habit; to be used to
+要求	yāoqiú	to ask, require; demand, requirement
+需要	xūyào	to need
+应该	yīnggāi	should, ought to
+必须	bìxū	must, have to
+努力	nǔlì	to try hard; hard-working
+完成	wánchéng	to finish, complete
+提高	tígāo	to improve, raise
+影响	yǐngxiǎng	to affect; influence, effect
+变化	biànhuà	change; to change
+结束	jiéshù	to end, finish
+安静	ānjìng	quiet
+干净	gānjìng	clean
+舒服	shūfu	comfortable; feeling well
+方便	fāngbiàn	convenient
+简单	jiǎndān	simple
+容易	róngyì	easy
+难	nán	difficult, hard
+差	chà	poor, bad; to be short of
+清楚	qīngchu	clear
+奇怪	qíguài	strange, odd
+重要	zhòngyào	important
+主要	zhǔyào	main
+特别	tèbié	special; especially
+一般	yībān	usually; ordinary
+有名	yǒumíng	famous
+其他	qítā	other
+聪明	cōngming	clever, intelligent
+认真	rènzhēn	serious, conscientious
+可爱	kě'ài	cute, lovely
+年轻	niánqīng	young
+老	lǎo	old
+旧	jiù	old, used (not new)
+坏	huài	bad; broken
+短	duǎn	short (in length or time)
+绿	lǜ	green
+蓝	lán	blue
+一直	yīzhí	always, all along; straight (ahead)
+一定	yīdìng	certainly, definitely; must (be)
+总是	zǒngshì	always
+经常	jīngcháng	often
+突然	tūrán	suddenly; sudden
+终于	zhōngyú	finally, at last
+马上	mǎshàng	at once, right away
+先	xiān	first, beforehand
+然后	ránhòu	then, after that
+又	yòu	again (already happened); and also
+才	cái	not until; only (then)
+更	gèng	even more, more
+几乎	jīhū	almost
+其实	qíshí	actually, in fact
+当然	dāngrán	of course
+比较	bǐjiào	fairly, quite; to compare
+多么	duōme	how (in exclamations)
+最后	zuìhòu	last; finally
+如果	rúguǒ	if
+或者	huòzhě	or (in statements)
+还是	háishi	or (in questions); still; had better
+而且	érqiě	and also, moreover
+不但	búdàn	not only
+除了	chúle	apart from, except; as well as
+只有	zhǐyǒu	only (if); only have
+一边	yībiān	while, at the same time; one side
+为	wèi	for (someone's benefit)
+为了	wèile	in order to; for the sake of
+关于	guānyú	about, concerning
+根据	gēnjù	according to, based on
+向	xiàng	towards; to (someone)
+跟	gēn	with; and; to follow
+把	bǎ	moves the object before the verb
+被	bèi	marks the passive
+地	de	links description to verb after (-ly)
+极	jí	extremely
+越	yuè	the more… the more
+一样	yīyàng	the same; as… as
+像	xiàng	to be like, look like
+起来	qǐlai	to get up; (after verb) to start doing
+啊	a	softens sentence or adds feeling

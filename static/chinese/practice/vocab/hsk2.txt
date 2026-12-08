@@ -1,0 +1,148 @@
+早上	zǎoshang	early morning
+晚上	wǎnshang	evening, night
+去年	qùnián	last year
+日	rì	day of the month; sun
+时间	shíjiān	time
+小时	xiǎoshí	hour
+生日	shēngrì	birthday
+晴	qíng	sunny, clear
+阴	yīn	cloudy, overcast
+雪	xuě	snow
+百	bǎi	hundred
+千	qiān	thousand
+两	liǎng	two (before measure word)
+第一	dìyī	first
+件	jiàn	measure word for clothes
+次	cì	time, occurrence
+一下	yīxià	briefly, have a go
+哥哥	gēge	older brother
+姐姐	jiějie	older sister
+弟弟	dìdi	younger brother
+妹妹	mèimei	younger sister
+丈夫	zhàngfu	husband
+妻子	qīzi	wife
+孩子	háizi	child
+男	nán	male
+女	nǚ	female
+服务员	fúwùyuán	waiter, waitress
+大家	dàjiā	everyone
+姓	xìng	surname
+您	nín	you (polite)
+它	tā	it
+宾馆	bīnguǎn	hotel
+房间	fángjiān	room
+门	mén	door, gate
+机场	jīchǎng	airport
+火车站	huǒchēzhàn	railway station
+公共汽车	gōnggòng qìchē	bus
+票	piào	ticket
+路	lù	road, way
+公司	gōngsī	company, firm
+教室	jiàoshì	classroom
+左边	zuǒbian	left side
+右边	yòubian	right side
+旁边	pángbiān	beside, next to
+外	wài	outside
+往	wǎng	towards
+从	cóng	from
+离	lí	away from
+远	yuǎn	far
+近	jìn	near, close
+羊肉	yángròu	lamb, mutton
+鸡蛋	jīdàn	egg
+鱼	yú	fish
+面条	miàntiáo	noodles
+西瓜	xīguā	watermelon
+牛奶	niúnǎi	milk
+咖啡	kāfēi	coffee
+好吃	hǎochī	tasty, delicious
+手机	shǒujī	mobile phone
+手表	shǒubiǎo	watch
+报纸	bàozhǐ	newspaper
+铅笔	qiānbǐ	pencil
+药	yào	medicine
+身体	shēntǐ	body; health
+眼睛	yǎnjing	eye
+颜色	yánsè	colour
+白	bái	white
+黑	hēi	black; dark
+红	hóng	red
+课	kè	lesson, class
+题	tí	question, problem
+考试	kǎoshì	exam
+问题	wèntí	question, problem
+意思	yìsi	meaning
+事情	shìqing	thing, matter
+上班	shàngbān	to go to work
+运动	yùndòng	sport, exercise
+跑步	pǎobù	to run, jog
+游泳	yóuyǒng	to swim; swimming
+打篮球	dǎ lánqiú	to play basketball
+跳舞	tiàowǔ	to dance
+唱歌	chànggē	to sing
+旅游	lǚyóu	to travel; tourism
+玩	wán	to play, have fun
+起床	qǐchuáng	to get up
+穿	chuān	to wear, put on
+洗	xǐ	to wash
+休息	xiūxi	to rest, take a break
+生病	shēngbìng	to be ill, fall ill
+笑	xiào	to laugh, smile
+等	děng	to wait for
+找	zhǎo	to look for; find
+准备	zhǔnbèi	to prepare, get ready
+开始	kāishǐ	to begin, start
+完	wán	to finish; used up
+走	zǒu	to walk; leave
+进	jìn	to enter, go in
+出	chū	to go out, come out
+到	dào	to arrive; to (a place)
+送	sòng	to give as present; to see off
+给	gěi	to give; for, to
+卖	mài	to sell
+说话	shuōhuà	to talk, speak
+问	wèn	to ask
+告诉	gàosu	to tell
+介绍	jièshào	to introduce
+帮助	bāngzhù	to help; help
+觉得	juéde	to feel; think
+知道	zhīdào	to know
+懂	dǒng	to understand
+要	yào	to want; will; must
+可能	kěnéng	might; possible
+希望	xīwàng	to hope; hope
+让	ràng	to let; make
+新	xīn	new
+贵	guì	expensive
+便宜	piányi	cheap
+累	lèi	tired
+忙	máng	busy
+快乐	kuàilè	happy
+快	kuài	fast; soon
+慢	màn	slow
+高	gāo	tall, high
+长	cháng	long
+对	duì	right, correct
+错	cuò	wrong; mistake
+非常	fēicháng	very, extremely
+最	zuì	most
+真	zhēn	really, truly
+也	yě	also, too
+还	hái	still; also
+就	jiù	then; just; right away
+再	zài	again; then (later)
+已经	yǐjīng	already
+一起	yīqǐ	together
+别	bié	don't (commands)
+每	měi	every, each
+因为	yīnwèi	because
+所以	suǒyǐ	so, therefore
+虽然	suīrán	although
+但是	dànshì	but, however
+为什么	wèishénme	why
+着	zhe	marks ongoing action/state
+过	guò	have done before
+得	de	links verb to description
+吧	ba	suggests or checks
+正在	zhèngzài	in the middle of
+比	bǐ	than (comparisons)

@@ -1,0 +1,292 @@
+现在是三点一刻	xiànzài shì sān diǎn yī kè	It's a quarter past three.
+现在是三点半	xiànzài shì sān diǎn bàn	It's half past three.
+现在是春	xiànzài shì chūn	It is spring now.
+现在是夏	xiànzài shì xià	It is summer now.
+现在是秋	xiànzài shì qiū	It is autumn now.
+现在是冬，很冷	xiànzài shì dōng, hěn lěng	It's winter now, very cold.
+现在是什么季节	xiànzài shì shénme jìjié	What season is it now?
+周末我想去公园	zhōumò wǒ xiǎng qù gōngyuán	On the weekend I want to go to the park.
+今天是一个节日	jīntiān shì yí gè jiérì	Today is a holiday.
+我刚才看见他了	wǒ gāngcái kànjiàn tā le	I just saw him a moment ago.
+以前我住在北京	yǐqián wǒ zhù zài Běijīng	Before, I lived in Beijing.
+过去的事情别想了	guòqù de shìqing bié xiǎng le	Don't think about past matters.
+我最近很忙	wǒ zuìjìn hěn máng	I've been very busy recently.
+后来他回家了	hòulái tā huí jiā le	Afterwards he went home.
+我等了很久	wǒ děng le hěn jiǔ	I waited for a long time.
+等一会儿	děng yīhuìr	Wait a moment.
+时间过得很快	shíjiān guò de hěn kuài	Time passes very quickly.
+今天刮风	jīntiān guāfēng	It's windy today.
+太阳很大	tàiyáng hěn dà	The sun is very strong.
+月亮很漂亮	yuèliang hěn piàoliang	The moon is very pretty.
+树上有鸟	shù shàng yǒu niǎo	There's a bird in the tree.
+草是绿的	cǎo shì lǜ de	Grass is green.
+黄河很长	Huánghé hěn cháng	The Yellow River is very long.
+学校的环境很好	xuéxiào de huánjìng hěn hǎo	The school's environment is very good.
+熊猫是中国的动物	xióngmāo shì Zhōngguó de dòngwù	The panda is a Chinese animal.
+马跑得很快	mǎ pǎo de hěn kuài	The horse runs very fast.
+我奶奶很健康	wǒ nǎinai hěn jiànkāng	My grandma is very healthy.
+我爷爷很老	wǒ yéye hěn lǎo	My grandpa is very old.
+这是我叔叔	zhè shì wǒ shūshu	This is my uncle.
+这是我阿姨	zhè shì wǒ āyí	This is my aunt.
+他是我的邻居	tā shì wǒ de línjū	He is my neighbor.
+她是我的客人	tā shì wǒ de kèrén	She is my guest.
+他是我的同事	tā shì wǒ de tóngshì	He is my colleague.
+她是公司的经理	tā shì gōngsī de jīnglǐ	She is the company's manager.
+校长很忙	xiàozhǎng hěn máng	The principal is very busy.
+他是出租车司机	tā shì chūzūchē sījī	He is a taxi driver.
+别人都走了	biérén dōu zǒu le	Everyone else has left.
+我自己去	wǒ zìjǐ qù	I'll go myself.
+我们的关系很好	wǒmen de guānxi hěn hǎo	Our relationship is very good.
+她的头发很长	tā de tóufa hěn cháng	Her hair is very long.
+他的脸很红	tā de liǎn hěn hóng	His face is very red.
+他的鼻子很大	tā de bízi hěn dà	His nose is very big.
+他的嘴很小	tā de zuǐ hěn xiǎo	His mouth is very small.
+他的耳朵很大	tā de ěrduo hěn dà	His ears are very big.
+我的脚很疼	wǒ de jiǎo hěn téng	My foot hurts a lot.
+他的腿很长	tā de tuǐ hěn cháng	His legs are long.
+他的个子很高	tā de gèzi hěn gāo	He is very tall.
+他长得很高	tā zhǎng de hěn gāo	He grew to be very tall.
+他很胖	tā hěn pàng	He is very fat.
+她很瘦	tā hěn shòu	She is very thin.
+他很矮	tā hěn ǎi	He is very short.
+我感冒了	wǒ gǎnmào le	I caught a cold.
+我发烧了	wǒ fāshāo le	I have a fever.
+我的身体很健康	wǒ de shēntǐ hěn jiànkāng	My body is very healthy.
+我喜欢锻炼	wǒ xǐhuan duànliàn	I like to exercise.
+我洗澡	wǒ xǐzǎo	I take a shower.
+我刷牙	wǒ shuāyá	I brush my teeth.
+洗手间在哪儿	xǐshǒujiān zài nǎr	Where is the toilet?
+我打扫房间	wǒ dǎsǎo fángjiān	I clean the room.
+冰箱里有牛奶	bīngxiāng lǐ yǒu niúnǎi	There's milk in the fridge.
+房间里有空调	fángjiān lǐ yǒu kōngtiáo	There's air conditioning in the room.
+请开灯	qǐng kāi dēng	Please turn on the light.
+我们坐电梯	wǒmen zuò diàntī	We take the lift.
+我家在五楼	wǒ jiā zài wǔ lóu	My home is on the fifth floor.
+盘子里有苹果	pánzi lǐ yǒu píngguǒ	There are apples on the plate.
+碗里有米饭	wǎn lǐ yǒu mǐfàn	There's rice in the bowl.
+请给我筷子	qǐng gěi wǒ kuàizi	Please give me chopsticks.
+瓶子里有水	píngzi lǐ yǒu shuǐ	There's water in the bottle.
+我喜欢吃面包	wǒ xǐhuan chī miànbāo	I like to eat bread.
+我喜欢吃蛋糕	wǒ xǐhuan chī dàngāo	I like to eat cake.
+我喜欢吃香蕉	wǒ xǐhuan chī xiāngjiāo	I like to eat bananas.
+他喜欢喝啤酒	tā xǐhuan hē píjiǔ	He likes to drink beer.
+你想喝什么饮料	nǐ xiǎng hē shénme yǐnliào	What drink do you want?
+这是菜单	zhè shì càidān	This is the menu.
+这个水果很新鲜	zhège shuǐguǒ hěn xīnxiān	This fruit is very fresh.
+这个很甜	zhège hěn tián	This is very sweet.
+我吃饱了	wǒ chībǎo le	I'm full.
+我饿了	wǒ è le	I'm hungry.
+我渴了	wǒ kě le	I'm thirsty.
+这件衬衫很好看	zhè jiàn chènshān hěn hǎokàn	This shirt looks nice.
+这条裤子很贵	zhè tiáo kùzi hěn guì	These trousers are expensive.
+这条裙子很漂亮	zhè tiáo qúnzi hěn piàoliang	This skirt is very pretty.
+他的帽子是红的	tā de màozi shì hóng de	His hat is red.
+这双皮鞋很贵	zhè shuāng píxié hěn guì	This pair of leather shoes is expensive.
+这个包很漂亮	zhège bāo hěn piàoliang	This bag is very pretty.
+下雨了，带伞	xiàyǔ le, dài sǎn	It's raining, bring an umbrella.
+这是给你的礼物	zhè shì gěi nǐ de lǐwù	This is a gift for you.
+我去超市买东西	wǒ qù chāoshì mǎi dōngxi	I go to the supermarket to buy things.
+银行在哪儿	yínháng zài nǎr	Where is the bank?
+我有一张信用卡	wǒ yǒu yì zhāng xìnyòngkǎ	I have a credit card.
+这只狗很可爱	zhè zhī gǒu hěn kě'ài	This dog is very cute.
+这位是我的老师	zhè wèi shì wǒ de lǎoshī	This is my teacher.
+这条路很长	zhè tiáo lù hěn cháng	This road is very long.
+他有一辆自行车	tā yǒu yí liàng zìxíngchē	He has a bicycle.
+这段时间我很忙	zhè duàn shíjiān wǒ hěn máng	During this period I've been very busy.
+这种东西很贵	zhè zhǒng dōngxi hěn guì	This kind of thing is expensive.
+我家有五口人	wǒ jiā yǒu wǔ kǒu rén	My family has five members.
+这是十层楼	zhè shì shí céng lóu	This is a ten-story building.
+这是一百米	zhè shì yì bǎi mǐ	This is 100 meters.
+这是五十公斤	zhè shì wǔshí gōngjīn	This is fifty kilograms.
+这是十元	zhè shì shí yuán	This is ten yuan.
+这是五角	zhè shì wǔ jiǎo	This is five jiao.
+这是一万块钱	zhè shì yí wàn kuài qián	This is ten thousand yuan.
+一共多少钱	yígòng duōshao qián	How much is it in total?
+这是一个好地方	zhè shì yí gè hǎo dìfang	This is a good place.
+北京是中国的城市	Běijīng shì Zhōngguó de chéngshì	Beijing is a city in China.
+中国是一个国家	Zhōngguó shì yí gè guójiā	China is a country.
+世界很大	shìjiè hěn dà	The world is very big.
+北方很冷	běifāng hěn lěng	The north is very cold.
+公园在东	gōngyuán zài dōng	The park is to the east.
+银行在西	yínháng zài xī	The bank is to the west.
+学校在南	xuéxiào zài nán	The school is to the south.
+商店在附近	shāngdiàn zài fùjìn	The store is nearby.
+我在中间	wǒ zài zhōngjiān	I am in the middle.
+这条街道很长	zhè tiáo jiēdào hěn cháng	This street is very long.
+公园里有很多人	gōngyuán lǐ yǒu hěn duō rén	There are many people in the park.
+图书馆在学校里	túshūguǎn zài xuéxiào lǐ	The library is inside the school.
+他在办公室	tā zài bàngōngshì	He is in the office.
+我们坐地铁去	wǒmen zuò dìtiě qù	We go by subway.
+他骑自行车去	tā qí zìxíngchē qù	He rides a bicycle there.
+我们坐船去	wǒmen zuò chuán qù	We go by boat.
+飞机起飞了	fēijī qǐfēi le	The airplane took off.
+我的护照在哪儿	wǒ de hùzhào zài nǎr	Where is my passport?
+这是我的行李箱	zhè shì wǒ de xínglixiāng	This is my suitcase.
+请给我地图	qǐng gěi wǒ dìtú	Please give me a map.
+这是我的照相机	zhè shì wǒ de zhàoxiàngjī	This is my camera.
+我们要搬家	wǒmen yào bān jiā	We need to move house.
+我在做作业	wǒ zài zuò zuòyè	I'm doing homework.
+我在复习	wǒ zài fùxí	I'm reviewing.
+我在练习汉语	wǒ zài liànxí Hànyǔ	I'm practicing Chinese.
+我是三年级的学生	wǒ shì sān niánjí de xuésheng	I am a third-grade student.
+我在一班	wǒ zài yī bān	I am in class one.
+我的成绩很好	wǒ de chéngjì hěn hǎo	My grades are very good.
+我喜欢数学	wǒ xǐhuan shùxué	I like math.
+我喜欢历史	wǒ xǐhuan lìshǐ	I like history.
+我在学习中文	wǒ zài xuéxí Zhōngwén	I'm studying Chinese.
+这是一个句子	zhè shì yí gè jùzi	This is a sentence.
+这是我的词典	zhè shì wǒ de cídiǎn	This is my dictionary.
+黑板在前面	hēibǎn zài qiánmiàn	The blackboard is at the front.
+这是我的笔记本	zhè shì wǒ de bǐjìběn	This is my notebook.
+他的汉语水平很高	tā de Hànyǔ shuǐpíng hěn gāo	His Chinese level is very high.
+我想去留学	wǒ xiǎng qù liúxué	I want to go study abroad.
+我们有一个会议	wǒmen yǒu yí gè huìyì	We have a meeting.
+我要请假	wǒ yào qǐngjià	I need to ask for time off.
+我给你发电子邮件	wǒ gěi nǐ fā diànzǐ yóujiàn	I'll send you an email.
+我在上网	wǒ zài shàngwǎng	I'm online.
+我在看新闻	wǒ zài kàn xīnwén	I'm watching the news.
+这个节目很有名	zhège jiémù hěn yǒumíng	This show is very famous.
+我喜欢玩游戏	wǒ xǐhuan wán yóuxì	I like playing games.
+我喜欢听音乐	wǒ xǐhuan tīng yīnyuè	I like listening to music.
+我听到声音了	wǒ tīngdào shēngyīn le	I heard a sound.
+这是一个好故事	zhè shì yí gè hǎo gùshi	This is a good story.
+这是我的照片	zhè shì wǒ de zhàopiàn	This is my photo.
+我喜欢中国文化	wǒ xǐhuan Zhōngguó wénhuà	I like Chinese culture.
+我喜欢体育	wǒ xǐhuan tǐyù	I like PE and sports.
+今天有比赛	jīntiān yǒu bǐsài	There's a match today.
+我的爱好是旅游	wǒ de àihào shì lǚyóu	My hobby is travel.
+我喜欢爬山	wǒ xǐhuan páshān	I like hiking.
+他在画画	tā zài huà huà	He is drawing.
+我们在聊天	wǒmen zài liáotiān	We are chatting.
+我害怕狗	wǒ hàipà gǒu	I'm afraid of dogs.
+我很担心你	wǒ hěn dānxīn nǐ	I'm very worried about you.
+别着急	bié zháojí	Don't be anxious.
+他生气了	tā shēngqì le	He got angry.
+我很难过	wǒ hěn nánguò	I'm very sad.
+我很满意	wǒ hěn mǎnyì	I'm very satisfied.
+你放心吧	nǐ fàngxīn ba	Don't worry.
+谢谢你关心我	xièxie nǐ guānxīn wǒ	Thank you for caring about me.
+我对音乐感兴趣	wǒ duì yīnyuè gǎn xìngqù	I'm interested in music.
+我愿意帮助你	wǒ yuànyì bāngzhù nǐ	I'm willing to help you.
+他对我很热情	tā duì wǒ hěn rèqíng	He is very warm to me.
+请拿一个杯子	qǐng ná yí gè bēizi	Please take a cup.
+请放在这	qǐng fàng zài zhè	Please put it here.
+请带钱	qǐng dài qián	Please bring money.
+我想借一本书	wǒ xiǎng jiè yì běn shū	I want to borrow a book.
+我要还钱	wǒ yào huán qián	I need to pay back the money.
+我想换衣服	wǒ xiǎng huàn yīfu	I want to change clothes.
+我会用电脑	wǒ huì yòng diànnǎo	I know how to use a computer.
+我去接你	wǒ qù jiē nǐ	I'll go pick you up.
+我发了一个电子邮件	wǒ fāle yí gè diànzǐ yóujiàn	I sent an email.
+请关门	qǐng guān mén	Please close the door.
+我想买花	wǒ xiǎng mǎi huā	I want to buy flowers.
+我们见面吧	wǒmen jiànmiàn ba	Let's meet up.
+我遇到了老朋友	wǒ yùdào le lǎo péngyou	I ran into an old friend.
+我想参加比赛	wǒ xiǎng cānjiā bǐsài	I want to take part in the competition.
+请帮忙	qǐng bāngmáng	Please help.
+她在照顾孩子	tā zài zhàogù háizi	She is taking care of the child.
+欢迎你来	huānyíng nǐ lái	Welcome, come in.
+我要离开了	wǒ yào líkāi le	I'm about to leave.
+我迟到了	wǒ chídào le	I'm late.
+我朋友结婚了	wǒ péngyou jiéhūn le	My friend got married.
+我经过学校	wǒ jīngguò xuéxiào	I pass by the school.
+公共汽车站在哪儿	gōnggòng qìchē zhàn zài nǎr	Where's the bus stop?
+他哭了	tā kū le	He cried.
+我想试一下	wǒ xiǎng shì yīxià	I want to try it.
+请检查一下	qǐng jiǎnchá yīxià	Please check it.
+过马路要小心	guò mǎlù yào xiǎoxīn	Crossing the road requires care.
+我认为你是对的	wǒ rènwéi nǐ shì duì de	I think you're right.
+我相信你	wǒ xiāngxìn nǐ	I believe you.
+我了解你	wǒ liǎojiě nǐ	I understand you.
+我明白了	wǒ míngbai le	I understand now.
+我发现了问题	wǒ fāxiàn le wèntí	I discovered a problem.
+请注意	qǐng zhùyì	Please pay attention.
+我记得你	wǒ jìde nǐ	I remember you.
+我忘记了	wǒ wàngjì le	I forgot.
+我决定去北京	wǒ juédìng qù Běijīng	I decided to go to Beijing.
+我打算明天去	wǒ dǎsuàn míngtiān qù	I plan to go tomorrow.
+我选择这个	wǒ xuǎnzé zhège	I choose this one.
+我同意你	wǒ tóngyì nǐ	I agree with you.
+我解决了问题	wǒ jiějué le wèntí	I solved the problem.
+这是个好办法	zhè shì gè hǎo bànfǎ	This is a good method.
+这是个好机会	zhè shì gè hǎo jīhuì	This is a good opportunity.
+老师教我们汉语	lǎoshī jiāo wǒmen Hànyǔ	The teacher teaches us Chinese.
+请讲一个故事	qǐng jiǎng yí gè gùshi	Please tell a story.
+请回答问题	qǐng huídá wèntí	Please answer the question.
+这是我的习惯	zhè shì wǒ de xíguàn	This is my habit.
+老师要求我们练习	lǎoshī yāoqiú wǒmen liànxí	The teacher requires us to practice.
+我需要帮助	wǒ xūyào bāngzhù	I need help.
+你应该休息	nǐ yīnggāi xiūxi	You should rest.
+你必须去	nǐ bìxū qù	You must go.
+我很努力学习	wǒ hěn nǔlì xuéxí	I study very hard.
+我完成了作业	wǒ wánchéng le zuòyè	I finished the homework.
+我想提高汉语水平	wǒ xiǎng tígāo Hànyǔ shuǐpíng	I want to improve my Chinese level.
+天气影响我	tiānqì yǐngxiǎng wǒ	The weather affects me.
+这是个变化	zhè shì gè biànhuà	This is a change.
+电影结束了	diànyǐng jiéshù le	The movie has ended.
+教室很安静	jiàoshì hěn ānjìng	The classroom is very quiet.
+房间很干净	fángjiān hěn gānjìng	The room is very clean.
+这个房间很舒服	zhège fángjiān hěn shūfu	This room is very comfortable.
+坐地铁很方便	zuò dìtiě hěn fāngbiàn	Taking the subway is very convenient.
+这个问题很简单	zhège wèntí hěn jiǎndān	This question is very simple.
+这个很容易	zhège hěn róngyì	This is very easy.
+这个很难	zhège hěn nán	This is very difficult.
+他的身体很差	tā de shēntǐ hěn chà	His health is quite poor.
+现在很清楚了	xiànzài hěn qīngchu le	Now it's very clear.
+这件事情很奇怪	zhè jiàn shìqing hěn qíguài	This matter is very strange.
+这很重要	zhè hěn zhòngyào	This is very important.
+这是主要的问题	zhè shì zhǔyào de wèntí	This is the main problem.
+他对我特别好	tā duì wǒ tèbié hǎo	He is especially good to me.
+我一般七点起床	wǒ yībān qī diǎn qǐchuáng	I usually get up at 7.
+这个饭店很有名	zhège fàndiàn hěn yǒumíng	This restaurant is very famous.
+还有其他问题吗	hái yǒu qítā wèntí ma	Are there other questions?
+他很聪明	tā hěn cōngming	He is very clever.
+她很认真	tā hěn rènzhēn	She is very conscientious.
+这只猫很可爱	zhè zhī māo hěn kě'ài	This cat is very cute.
+他很年轻	tā hěn niánqīng	He is very young.
+这是旧衣服	zhè shì jiù yīfu	This is old clothing.
+这个人很坏	zhège rén hěn huài	This person is very bad.
+这个很短	zhège hěn duǎn	This is very short.
+这是蓝的	zhè shì lán de	This is blue.
+我一直很忙	wǒ yīzhí hěn máng	I've been busy all along.
+我一定会去	wǒ yídìng huì qù	I will definitely go.
+他总是迟到	tā zǒngshì chídào	He is always late.
+我经常运动	wǒ jīngcháng yùndòng	I exercise often.
+他突然笑了	tā tūrán xiào le	He suddenly laughed.
+我终于到了	wǒ zhōngyú dào le	I finally arrived.
+他马上就到	tā mǎshàng jiù dào	He'll be here right away.
+你先说	nǐ xiān shuō	You go first.
+然后我们去商店	ránhòu wǒmen qù shāngdiàn	Then we go to the store.
+我又来了	wǒ yòu lái le	I've come again.
+他才来	tā cái lái	He's only just coming now.
+这个更好	zhège gèng hǎo	This one is even better.
+我几乎忘记了	wǒ jīhū wàngjì le	I almost forgot.
+其实我也不知道	qíshí wǒ yě bù zhīdào	Actually, I don't know either.
+他当然同意	tā dāngrán tóngyì	He of course agrees.
+这个比较便宜	zhège bǐjiào piányi	This one is relatively cheap.
+这个多么漂亮	zhège duōme piàoliang	How pretty this is!
+这是最后一个问题	zhè shì zuìhòu yí gè wèntí	This is the last question.
+如果你来，我很高兴	rúguǒ nǐ lái, wǒ hěn gāoxìng	If you come, I'll be happy.
+你要茶或者咖啡	nǐ yào chá huòzhě kāfēi	Do you want tea or coffee?
+你去还是不去	nǐ qù háishi bú qù	Are you going or not?
+他很高，而且很聪明	tā hěn gāo, érqiě hěn cōngming	He is tall, and also clever.
+他不但聪明，而且努力	tā búdàn cōngming, érqiě nǔlì	He's not only clever, but also hardworking.
+除了你，大家都去	chúle nǐ, dàjiā dōu qù	Except for you, everyone's going.
+只有你知道	zhǐyǒu nǐ zhīdào	Only you know.
+他一边走一边说	tā yībiān zǒu yībiān shuō	He talks while walking.
+这是为你准备的	zhè shì wèi nǐ zhǔnbèi de	This was prepared for you.
+我为了你努力	wǒ wèile nǐ nǔlì	I work hard for you.
+关于这个问题	guānyú zhège wèntí	Regarding this problem.
+根据老师说的	gēnjù lǎoshī shuō de	According to what the teacher said.
+他向我说	tā xiàng wǒ shuō	He said to me.
+我跟你去	wǒ gēn nǐ qù	I'll go with you.
+我把门关了	wǒ bǎ mén guān le	I closed the door.
+我被他看见了	wǒ bèi tā kànjiàn le	I was seen by him.
+他很高兴地笑了	tā hěn gāoxìng de xiào le	He laughed happily.
+这个极好	zhège jí hǎo	This is extremely good.
+越来越好	yuè lái yuè hǎo	Better and better.
+她长得像妈妈	tā zhǎng de xiàng māma	She looks like her mom.
+他站起来了	tā zhàn qǐlai le	He stood up.
+这个菜好吃啊	zhège cài hǎochī a	This dish is tasty!
+现在是五点十分	xiànzài shì wǔ diǎn shí fēn	It's 5:10 now.
+这个和那个一样	zhège hé nàge yīyàng	This one is the same as that one.

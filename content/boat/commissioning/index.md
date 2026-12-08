@@ -47,7 +47,7 @@ The problems we found with the boat were not critical, just minor things (though
 * One of the panels in the master closet is missing two screws
 
 
-Eventually almost all of these got dealt with.  The leak in the hydraulic steering system was only discovered the day we left La Rochelle and
+Eventually almost all of these got dealt with, but it was on us to report the problems and keep the pressure on till they got fixed.  The leak in the hydraulic steering system was only discovered the day we left La Rochelle and
 it got fixed in Falmouth.  Never did get the missing screws for the closet panel!
 
 Our dealer from Seattle flew over and spent a week with us helping with the checkout and dealing with FP.
@@ -72,13 +72,13 @@ then travel deep into the Baltic Sea.  Pretty ambitious for two catamaran newbie
 {{< figure src="IMG_1247.jpg" alt="map" caption="Underwater lights which at best cast a dim glow" >}}
 {{< figure src="IMG_1249.jpg" alt="map" caption="Grounding plate - disperses stray current to water" >}}
 {{< figure src="IMG_1250.jpg" alt="map" caption="Underwater hatch for access once your boat is capsized!" >}}
-{{< figure src="IMG_1254.jpg" alt="map" caption="Ramp where you could careen the boat at low tide" >}}
+{{< figure src="IMG_1254.jpg" alt="map" caption="Ramp where we could careen the boat at low tide" >}}
 {{< figure src="IMG_1258.jpg" alt="map" caption="Watermaker intake" >}}
 {{< figure src="IMG_1261.jpg" alt="map" caption="On the ramp" >}}
 {{< figure src="IMG_1266.jpg" alt="map" caption="Our first ding - knocked the transom coming off the ramp" >}}
 {{< figure src="IMG_1269.jpg" alt="map" caption="A party with fellow boat buyers" >}}
 {{< figure src="IMG_1276.jpg" alt="map" caption="Checking output of MPPTs - what's up with MPPT-290?" >}}
-{{< figure src="IMG_1290.jpg" alt="map" caption="220v breaker box" >}}
+{{< figure src="IMG_1290.jpg" alt="map" caption="220v breaker box - it would be nice to have a switch in the cabin to turn on/off the water heater" >}}
 {{< figure src="IMG_1359.jpg" alt="map" caption="Going up the mast" >}}
 {{< figure src="IMG_1362.jpg" alt="map" caption="Installing fender line protectors" >}}
 {{< figure src="IMG_1363.jpg" alt="map" caption="FP loves silkaflex" >}}

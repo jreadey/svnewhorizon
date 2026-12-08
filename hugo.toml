@@ -27,6 +27,10 @@ defaultContentLanguageInSubdir = false
     name = "Location"
     url = "location"
 
+  [[params.profileMode.buttons]]
+    name = "汉语"
+    url = "chinese"
+
 [params]
   ShowBreadCrumbs = true
   ShowPostNavLinks = true

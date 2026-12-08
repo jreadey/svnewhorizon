@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="gpx_from_logbook.py" xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+  <trk>
+    <name>Motoring</name>
+    <extensions>
+      <gpxx:DisplayColor>#2166ac</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.214120" lon="-3.773635">
+        <time>2023-04-09T06:48:48Z</time>
+      </trkpt>
+      <trkpt lat="50.209508" lon="-3.586894">
+        <time>2023-04-09T07:52:39Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sailing</name>
+    <extensions>
+      <gpxx:DisplayColor>#1a9850</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.209508" lon="-3.586894">
+        <time>2023-04-09T07:52:39Z</time>
+      </trkpt>
+      <trkpt lat="50.592452" lon="-2.454702">
+        <time>2023-04-09T16:00:00Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Docked</name>
+    <extensions>
+      <gpxx:DisplayColor>#666666</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.607996" lon="-2.450314">
+        <time>2023-04-12T18:00:28Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Anchored</name>
+    <extensions>
+      <gpxx:DisplayColor>#6a51a3</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.648806" lon="-1.932679">
+        <time>2023-04-17T06:44:48Z</time>
+      </trkpt>
+      <trkpt lat="50.648806" lon="-1.932676">
+        <time>2023-04-17T07:00:00Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Motoring</name>
+    <extensions>
+      <gpxx:DisplayColor>#2166ac</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.648806" lon="-1.932676">
+        <time>2023-04-17T07:00:00Z</time>
+      </trkpt>
+      <trkpt lat="50.648763" lon="-1.932853">
+        <time>2023-04-17T09:34:31Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Anchored</name>
+    <extensions>
+      <gpxx:DisplayColor>#6a51a3</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.648763" lon="-1.932853">
+        <time>2023-04-17T09:34:31Z</time>
+      </trkpt>
+      <trkpt lat="50.711228" lon="-1.984176">
+        <time>2023-04-17T12:00:32Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Docked</name>
+    <extensions>
+      <gpxx:DisplayColor>#666666</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.711228" lon="-1.984176">
+        <time>2023-04-17T12:00:32Z</time>
+      </trkpt>
+      <trkpt lat="50.711236" lon="-1.984187">
+        <time>2023-04-17T12:00:32Z</time>
+      </trkpt>
+      <trkpt lat="50.711241" lon="-1.984168">
+        <time>2023-04-17T16:45:15Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Motoring</name>
+    <extensions>
+      <gpxx:DisplayColor>#2166ac</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.711241" lon="-1.984168">
+        <time>2023-04-17T16:45:15Z</time>
+      </trkpt>
+      <trkpt lat="50.711238" lon="-1.984167">
+        <time>2023-04-17T16:49:34Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Motoring</name>
+    <extensions>
+      <gpxx:DisplayColor>#2166ac</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.651167" lon="-1.892555">
+        <time>2023-04-22T08:30:37Z</time>
+      </trkpt>
+      <trkpt lat="50.797429" lon="-1.120060">
+        <time>2023-04-22T12:40:47Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Motoring</name>
+    <extensions>
+      <gpxx:DisplayColor>#2166ac</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.777062" lon="-1.100045">
+        <time>2023-05-10T07:17:51Z</time>
+      </trkpt>
+      <trkpt lat="50.773918" lon="-1.097515">
+        <time>2023-05-10T07:19:09Z</time>
+      </trkpt>
+      <trkpt lat="50.850757" lon="-1.309290">
+        <time>2023-05-10T09:04:59Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Docked</name>
+    <extensions>
+      <gpxx:DisplayColor>#666666</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.850757" lon="-1.309290">
+        <time>2023-05-10T09:04:59Z</time>
+      </trkpt>
+      <trkpt lat="50.804478" lon="-1.272971">
+        <time>2023-05-10T11:32:05Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sailing</name>
+    <extensions>
+      <gpxx:DisplayColor>#1a9850</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.804478" lon="-1.272971">
+        <time>2023-05-10T11:32:05Z</time>
+      </trkpt>
+      <trkpt lat="50.797274" lon="-1.119911">
+        <time>2023-05-10T12:00:46Z</time>
+      </trkpt>
+      <trkpt lat="50.797373" lon="-1.120125">
+        <time>2023-05-10T13:00:49Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Docked</name>
+    <extensions>
+      <gpxx:DisplayColor>#666666</gpxx:DisplayColor>
+    </extensions>
+    <trkseg>
+      <trkpt lat="50.797293" lon="-1.120169">
+        <time>2023-05-14T06:20:50Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

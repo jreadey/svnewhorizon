@@ -18,8 +18,8 @@ for img in "$TARGET_DIR"/*.{heic,HEIC}; do
     rm "$img"
 done
 
-# Step 2: Resize all JPG and PNG images
-for img in "$TARGET_DIR"/*.{jpg,JPG,jpeg,JPEG,png,PNG}; do
+# Step 2: Resize all JPG images
+for img in "$TARGET_DIR"/*.{jpg,JPG,jpeg,JPEG}; do
     [ -e "$img" ] || continue
     echo "Resizing: $(basename "$img")"
     sips -Z $MAX_DIM "$img" > /dev/null

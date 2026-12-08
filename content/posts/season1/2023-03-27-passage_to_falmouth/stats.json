@@ -1,0 +1,43 @@
+{
+  "start": {
+    "time": "2023-03-27T08:01:37Z",
+    "lat": 46.14717,
+    "lon": -1.16208
+  },
+  "end": {
+    "time": "2023-04-04T19:47:28Z",
+    "lat": 50.15504,
+    "lon": -5.06361
+  },
+  "passage_hours": 203.76,
+  "distance_nm": 299.6,
+  "straight_line_nm": 286.8,
+  "avg_speed_kts": 1.5,
+  "avg_speed_underway_kts": 5.5,
+  "status_breakdown": [
+    {
+      "status": "Sailing",
+      "hours": 22.17,
+      "percent": 10.9,
+      "color": "#1a9850"
+    },
+    {
+      "status": "Motoring",
+      "hours": 32.02,
+      "percent": 15.7,
+      "color": "#2166ac"
+    },
+    {
+      "status": "Anchored",
+      "hours": 13.96,
+      "percent": 6.9,
+      "color": "#6a51a3"
+    },
+    {
+      "status": "Docked",
+      "hours": 135.61,
+      "percent": 66.6,
+      "color": "#666666"
+    }
+  ]
+}

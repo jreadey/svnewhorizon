@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaking Practice</title>
+<style>
+  :root{
+    --bg:#faf8f5; --fg:#2b2622; --muted:#6b6258; --card:#ffffff;
+    --border:#e2dcd3; --accent:#a8763e;
+    --red:#e05c4b; --blue:#3f7cc9;
+    --green:#4c9a5b;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1c1a17; --fg:#eee8df; --muted:#a69a8c; --card:#262320;
+      --border:#3a352e; --accent:#d4a46a;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    display:flex; justify-content:center; padding:2rem 1rem 4rem;
+  }
+  .wrap{width:100%; max-width:560px;}
+  .top{display:flex; justify-content:space-between; align-items:baseline; margin-bottom:1.25rem; gap:.75rem;}
+  .top a{color:var(--muted); text-decoration:none; font-size:.9rem;}
+  .top a:hover{text-decoration:underline;}
+  h1{font-size:1.3rem; margin:0;}
+  .level{color:var(--accent); font-weight:600;}
+  .hint-toggle{
+    border:1px solid var(--border); background:var(--card); color:var(--fg);
+    border-radius:8px; width:2.2rem; height:2.2rem; font-size:1.1rem; cursor:pointer;
+    display:flex; align-items:center; justify-content:center; flex:none;
+  }
+  .hint-toggle.off{color:var(--muted); opacity:.6;}
+  .progress{color:var(--muted); font-size:.85rem; margin-bottom:1.25rem;}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:12px;
+    padding:2rem 1.25rem; margin-bottom:1.25rem; text-align:center;
+  }
+  .hanzi{font-size:clamp(3rem,16vw,5rem); font-weight:600; line-height:1;}
+  .english{color:var(--muted); margin-top:.75rem; font-size:1.05rem; min-height:1.4em;}
+  .pinyin-reveal{color:var(--accent); margin-top:.75rem; font-size:clamp(2.4rem,12vw,4rem); font-weight:700; line-height:1.15; min-height:1.3em;}
+  .persistent-controls{display:flex; justify-content:space-between; gap:.5rem; margin-bottom:.75rem; flex-wrap:wrap;}
+  .persistent-controls button{
+    flex:1 1 0; padding:.55rem .6rem; border-radius:8px; border:1px solid var(--border);
+    background:var(--card); color:var(--fg); font-size:.95rem; cursor:pointer;
+  }
+  .persistent-controls button:hover{border-color:var(--accent);}
+  .persistent-controls button.paused{border-color:var(--accent); color:var(--accent);}
+  .persistent-controls button:disabled{opacity:.4; cursor:default; border-color:var(--border); color:var(--muted);}
+  @keyframes pulse{
+    0%,100%{box-shadow:0 0 0 0 rgba(168,118,62,.4);}
+    50%{box-shadow:0 0 0 .6rem rgba(168,118,62,0);}
+  }
+  .status{text-align:center; min-height:1.4rem; margin:1rem 0; font-size:1rem; color:var(--muted);}
+  .status.good{color:var(--green); font-weight:600;}
+  .status.bad{color:var(--red); font-weight:600;}
+  .meter{
+    height:.85rem; border-radius:999px; background:var(--border);
+    overflow:hidden; margin:0 0 .75rem;
+  }
+  .meter-fill{
+    height:100%; width:0%; border-radius:999px; background:var(--border);
+    transition:width .07s linear, background .07s linear;
+  }
+  .meter-note{text-align:center; font-size:.8rem; color:var(--muted); min-height:1.1rem; margin-bottom:.5rem;}
+  .complete{text-align:center;}
+  .complete button{
+    margin-top:1rem; padding:.6rem 1.2rem; border-radius:8px; border:1px solid var(--accent);
+    background:var(--accent); color:#fff; font-size:1rem; cursor:pointer;
+  }
+  .error{color:var(--red); text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="../../">&larr; 汉语</a>
+    <h1>Speaking Practice <span class="level" id="levelLabel"></span></h1>
+    <button id="hintToggle" class="hint-toggle" type="button" title="Show/hide definition"></button>
+  </div>
+  <div class="progress" id="progress"></div>
+  <div id="game"></div>
+</div>
+
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var level = (params.get('hsk') || 'HSK1').toUpperCase();
+  var sentenceMode = (params.get('mode') || 'words').toLowerCase() === 'sentences';
+  var vocabFile = '../vocab/' + level.toLowerCase() + (sentenceMode ? '-sentences' : '') + '.txt';
+  var itemLabel = sentenceMode ? 'Sentence' : 'Word';
+
+  var gameEl = document.getElementById('game');
+  var progressEl = document.getElementById('progress');
+  document.getElementById('levelLabel').textContent = level + (sentenceMode ? ' · Sentences' : '');
+
+  var words = [];
+  var queue = [];
+  var history = [];
+  var total = 0;
+  var done = 0;
+  var skipped = 0;
+  var current = null;
+  var advanceTimer = null;
+
+  var SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var recognitionSupported = !!SpeechRecognitionCtor;
+  var recognizer = null;
+  var listening = false;
+  var resultHandled = false;
+  var manualStop = false;
+  var paused = false;
+
+  var speechSupported = 'speechSynthesis' in window;
+  var chineseVoice = null;
+  function cacheChineseVoice(){
+    if(!speechSupported) return;
+    var voices = window.speechSynthesis.getVoices();
+    chineseVoice = voices.find(function(v){return /^zh/i.test(v.lang);}) || null;
+  }
+  if(speechSupported){
+    cacheChineseVoice();
+    window.speechSynthesis.onvoiceschanged = cacheChineseVoice;
+  }
+  function speak(text){
+    if(!speechSupported) return;
+    window.speechSynthesis.cancel();
+    var utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'zh-CN';
+    if(chineseVoice) utter.voice = chineseVoice;
+    window.speechSynthesis.speak(utter);
+  }
+
+  var hintToggleEl = document.getElementById('hintToggle');
+  var hintEnabled = true;
+  try{
+    var storedHint = localStorage.getItem('hanzi-speak-hint');
+    if(storedHint !== null) hintEnabled = storedHint === 'on';
+  }catch(e){}
+  function renderHintToggle(){
+    hintToggleEl.textContent = hintEnabled ? '💡' : '🙈';
+    hintToggleEl.classList.toggle('off', !hintEnabled);
+  }
+  renderHintToggle();
+  hintToggleEl.addEventListener('click', function(){
+    hintEnabled = !hintEnabled;
+    try{ localStorage.setItem('hanzi-speak-hint', hintEnabled ? 'on' : 'off'); }catch(e){}
+    renderHintToggle();
+    var englishEl = document.getElementById('englishHint');
+    if(englishEl) englishEl.textContent = hintEnabled && current ? current.english : '';
+  });
+
+  fetch(vocabFile).then(function(res){
+    if(!res.ok) throw new Error('missing');
+    return res.text();
+  }).then(function(text){
+    words = text.split('\n').map(function(l){return l.trim();}).filter(Boolean).map(function(line){
+      var parts = line.split('\t');
+      return {hanzi: parts[0], pinyin: parts[1], english: parts[2]};
+    }).filter(function(w){
+      return sentenceMode || w.hanzi.length === 2 || w.hanzi.length === 3;
+    });
+    if(words.length === 0) throw new Error('empty');
+    queue = shuffle(words.slice());
+    total = queue.length;
+    done = 0;
+    if(!recognitionSupported){
+      renderUnsupported();
+      return;
+    }
+    goNext();
+  }).catch(function(){
+    gameEl.innerHTML = '<p class="error">Couldn\'t load vocab list for ' + level + '. Expected a file at ' + vocabFile + '.</p>';
+  });
+
+  function shuffle(arr){
+    for(var i=arr.length-1;i>0;i--){
+      var j = Math.floor(Math.random()*(i+1));
+      var t = arr[i]; arr[i]=arr[j]; arr[j]=t;
+    }
+    return arr;
+  }
+
+  function updateProgress(){
+    progressEl.textContent = itemLabel + ' ' + Math.min(done+1,total) + ' of ' + total +
+      (skipped ? '  ·  Skipped: ' + skipped : '');
+  }
+
+  function chineseNumToInt(s){
+    var digitMap = {'零':0,'一':1,'二':2,'两':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9};
+    var total = 0, section = 0, num = 0;
+    for(var i=0;i<s.length;i++){
+      var ch = s[i];
+      if(ch in digitMap){
+        num = digitMap[ch];
+      }else if(ch === '十'){
+        if(num === 0) num = 1;
+        section += num * 10;
+        num = 0;
+      }else if(ch === '百'){
+        section += num * 100;
+        num = 0;
+      }else if(ch === '千'){
+        section += num * 1000;
+        num = 0;
+      }else if(ch === '万'){
+        total += (section + num) * 10000;
+        section = 0;
+        num = 0;
+      }
+    }
+    total += section + num;
+    return total;
+  }
+
+  // Chrome's recognizer sometimes transcribes spoken Chinese numbers (e.g. 二十)
+  // as Arabic numerals ("20") instead of hanzi. Canonicalize both sides to
+  // digits so "二十" and a transcript of "20" compare as equal.
+  function digitsForm(s){
+    return s.replace(/[零一二三四五六七八九十百千万两]+/g, function(run){
+      return String(chineseNumToInt(run));
+    });
+  }
+
+  function normalize(s){
+    var cleaned = (s || '').replace(/[\s，。！？、,.!?]/g, '');
+    return digitsForm(cleaned);
+  }
+
+  var meterAudioCtx = null;
+  var meterAnalyser = null;
+  var meterStream = null;
+  var meterRaf = null;
+
+  function setMeterNote(text){
+    var el = document.getElementById('meterNote');
+    if(el) el.textContent = text || '';
+  }
+
+  function startMeter(){
+    if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
+      setMeterNote('');
+      return;
+    }
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(function(stream){
+      meterStream = stream;
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      meterAudioCtx = new Ctx();
+      var source = meterAudioCtx.createMediaStreamSource(stream);
+      meterAnalyser = meterAudioCtx.createAnalyser();
+      meterAnalyser.fftSize = 512;
+      source.connect(meterAnalyser);
+      var data = new Uint8Array(meterAnalyser.fftSize);
+
+      function tick(){
+        if(!meterAnalyser) return;
+        meterAnalyser.getByteTimeDomainData(data);
+        var sumSquares = 0;
+        for(var i=0;i<data.length;i++){
+          var v = (data[i] - 128) / 128;
+          sumSquares += v * v;
+        }
+        var rms = Math.sqrt(sumSquares / data.length);
+        var level = Math.min(1, rms * 5);
+        var fill = document.getElementById('meterFill');
+        if(fill){
+          fill.style.width = (level * 100).toFixed(0) + '%';
+          fill.style.background = level > 0.5 ? 'var(--green)' :
+            (level > 0.12 ? 'var(--accent)' : 'var(--border)');
+        }
+        meterRaf = requestAnimationFrame(tick);
+      }
+      tick();
+    }).catch(function(err){
+      if(err && (err.name === 'NotFoundError' || err.name === 'DevicesNotFoundError')){
+        setMeterNote('⚠️ No microphone detected.');
+      }else if(err && (err.name === 'NotAllowedError' || err.name === 'SecurityError')){
+        setMeterNote('⚠️ Microphone access blocked — check your browser/site settings.');
+      }else{
+        setMeterNote('⚠️ Could not read microphone input.');
+      }
+    });
+  }
+
+  function stopMeter(){
+    if(meterRaf){ cancelAnimationFrame(meterRaf); meterRaf = null; }
+    if(meterStream){
+      meterStream.getTracks().forEach(function(t){ t.stop(); });
+      meterStream = null;
+    }
+    if(meterAudioCtx){
+      meterAudioCtx.close();
+      meterAudioCtx = null;
+    }
+    meterAnalyser = null;
+    var fill = document.getElementById('meterFill');
+    if(fill){ fill.style.width = '0%'; fill.style.background = 'var(--border)'; }
+  }
+
+  var listenToken = 0;
+
+  function createRecognizer(myToken){
+    var rec = new SpeechRecognitionCtor();
+    rec.lang = 'zh-CN';
+    rec.continuous = false;
+    rec.interimResults = false;
+    rec.maxAlternatives = 5;
+
+    rec.onresult = function(event){
+      if(myToken !== listenToken) return;
+      resultHandled = true;
+      listening = false;
+      var results = event.results[0];
+      var heardList = [];
+      var matched = false;
+      for(var i=0;i<results.length;i++){
+        var alt = results[i].transcript;
+        if(heardList.indexOf(alt) === -1) heardList.push(alt);
+        if(normalize(alt) === normalize(current.hanzi)){
+          matched = true;
+        }
+      }
+      if(matched){
+        handleCorrect();
+      }else{
+        handleIncorrect(heardList.join(' / '));
+      }
+    };
+    rec.onerror = function(event){
+      if(myToken !== listenToken) return;
+      resultHandled = true;
+      listening = false;
+      if(event.error === 'not-allowed' || event.error === 'service-not-allowed'){
+        handleIncorrect(null, 'Microphone access was blocked. Allow it in your browser, then try again.');
+      }else if(event.error === 'no-speech'){
+        handleIncorrect(null, "Didn't hear anything.");
+      }else{
+        handleIncorrect(null, 'Speech recognition error: ' + event.error);
+      }
+    };
+    rec.onend = function(){
+      if(myToken !== listenToken) return;
+      listening = false;
+      stopMeter();
+      if(manualStop){
+        manualStop = false;
+        return;
+      }
+      if(!resultHandled){
+        handleIncorrect(null, "Picked up sound, but couldn't settle on a word. Try speaking a bit slower and more clearly, right into the mic.");
+      }
+    };
+    return rec;
+  }
+
+  function abortListening(){
+    if(advanceTimer){ clearTimeout(advanceTimer); advanceTimer = null; }
+    if(listening){
+      manualStop = true;
+      listenToken++;
+      listening = false;
+      try{ recognizer.abort(); }catch(e){}
+    }
+    stopMeter();
+  }
+
+  function showCard(){
+    updateProgress();
+    renderCard();
+    renderPersistentControls();
+    if(paused){
+      renderPausedControls();
+    }else{
+      setTimeout(startListening, 150);
+    }
+  }
+
+  function goNext(){
+    abortListening();
+    if(current) history.push(current);
+    if(queue.length === 0){ showComplete(); return; }
+    current = queue.shift();
+    showCard();
+  }
+
+  function goBack(){
+    if(history.length === 0) return;
+    abortListening();
+    if(current) queue.unshift(current);
+    current = history.pop();
+    done = Math.max(0, done - 1);
+    showCard();
+  }
+
+  function hanziFontSize(len){
+    if(len <= 3) return '';
+    if(len <= 5) return 'font-size:clamp(2.2rem,11vw,3.4rem);';
+    if(len <= 8) return 'font-size:clamp(1.7rem,8vw,2.6rem);';
+    return 'font-size:clamp(1.3rem,6vw,2rem);';
+  }
+
+  function renderCard(){
+    var html = '<div class="card">';
+    html += '<div class="hanzi" style="' + hanziFontSize(current.hanzi.length) + '">' + escapeHtml(current.hanzi) + '</div>';
+    html += '<div class="english" id="englishHint">' + (hintEnabled ? escapeHtml(current.english) : '') + '</div>';
+    html += '<div class="pinyin-reveal" id="pinyinReveal"></div>';
+    html += '</div>';
+    html += '<div class="status" id="status"></div>';
+    html += '<div class="meter"><div class="meter-fill" id="meterFill"></div></div>';
+    html += '<div class="meter-note" id="meterNote"></div>';
+    html += '<div class="persistent-controls" id="persistentControls"></div>';
+    gameEl.innerHTML = html;
+  }
+
+  function renderUnsupported(){
+    gameEl.innerHTML = '<p class="error">Speech recognition isn\'t supported in this browser. ' +
+      'Try Chrome or Edge on desktop or Android.</p>';
+    progressEl.textContent = '';
+  }
+
+  function hearIt(){
+    speak(current.hanzi);
+    var pinyinEl = document.getElementById('pinyinReveal');
+    if(pinyinEl) pinyinEl.textContent = current.hanzi + '  ·  ' + current.pinyin;
+  }
+
+  function renderPersistentControls(){
+    var el = document.getElementById('persistentControls');
+    if(!el) return;
+    el.innerHTML =
+      '<button id="backBtn" type="button"' + (history.length === 0 ? ' disabled' : '') + '>⏮ Back</button>' +
+      '<button id="pauseBtn" type="button" class="' + (paused ? 'paused' : '') + '">' +
+        (paused ? '▶ Resume' : '⏸ Pause') +
+      '</button>' +
+      '<button id="skipBtn" type="button">⏭ Skip</button>' +
+      '<button id="hearBtn" type="button">🔊 Hear it</button>' +
+      '<button id="retryBtn" type="button"' + (paused ? ' disabled' : '') + '>🔁 Try again</button>';
+    document.getElementById('backBtn').addEventListener('click', goBack);
+    document.getElementById('pauseBtn').addEventListener('click', togglePause);
+    document.getElementById('skipBtn').addEventListener('click', skipWord);
+    document.getElementById('hearBtn').addEventListener('click', hearIt);
+    document.getElementById('retryBtn').addEventListener('click', retryListening);
+  }
+
+  function renderPausedControls(){
+    setStatus('Paused.');
+  }
+
+  function retryListening(){
+    if(paused) return;
+    abortListening();
+    setStatus('');
+    startListening();
+  }
+
+  function togglePause(){
+    paused = !paused;
+    if(paused){
+      abortListening();
+      renderPersistentControls();
+      renderPausedControls();
+    }else{
+      renderPersistentControls();
+      setStatus('');
+      startListening();
+    }
+  }
+
+  function skipWord(){
+    skipped++;
+    done++;
+    goNext();
+  }
+
+  function setStatus(text, cls){
+    var s = document.getElementById('status');
+    if(!s) return;
+    s.textContent = text || '';
+    s.className = 'status' + (cls ? ' ' + cls : '');
+  }
+
+  function startListening(){
+    if(listening || paused) return;
+    listening = true;
+    resultHandled = false;
+    manualStop = false;
+    var myToken = ++listenToken;
+    recognizer = createRecognizer(myToken);
+    setStatus('🎙 Listening…');
+    setMeterNote('');
+    var pinyinEl = document.getElementById('pinyinReveal');
+    if(pinyinEl) pinyinEl.textContent = '';
+    startMeter();
+    try{
+      recognizer.start();
+    }catch(e){
+      listening = false;
+      stopMeter();
+      setStatus('Could not start the microphone.', 'bad');
+    }
+  }
+
+  function handleCorrect(){
+    setStatus('✅ Correct! ' + current.hanzi + ' (' + current.pinyin + ')', 'good');
+    done++;
+    advanceTimer = setTimeout(function(){ advanceTimer = null; goNext(); }, 1000);
+  }
+
+  function handleIncorrect(heard, customMessage){
+    var msg = customMessage || ('Heard: ' + (heard ? heard : '(nothing recognized)'));
+    setStatus(msg, 'bad');
+  }
+
+  function showComplete(){
+    progressEl.textContent = 'Done — ' + total + ' of ' + total +
+      (skipped ? '  ·  Skipped: ' + skipped : '');
+    gameEl.innerHTML = '<div class="complete"><p>You reviewed every ' + itemLabel.toLowerCase() +
+      ' in ' + level + (sentenceMode ? ' sentences' : '') + '.</p>' +
+      '<button id="restart">Practice again</button></div>';
+    document.getElementById('restart').addEventListener('click', function(){
+      location.reload();
+    });
+  }
+
+  function escapeHtml(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -45,8 +45,8 @@ Lithiums paired with the 48v bus really pay off as the generators can supply the
 
 With the Integrel system we basically had 3 more or less independent electrical grids:
 
-* 12v: 4 150 Ah AGM batteries.  Supports lights, navigation, watermaker, winch, windlass, frig and freezer
-* 48v: 4 7200 Wh LiFePo batteries.  Supports Air con and 10 kw Multiplus Invertor
+* 12v: 4 1800 Wh AGM batteries (7.2 kWh total).  Supports lights, navigation, watermaker, winch, windlass, frig and freezer
+* 48v: 4 7200 Wh LiFePo batteries (28.8 kWh total).  Supports Air con and 10 kW Multiplus Invertor
 * 220v: shore power and/or Multiplus Invertor.  Supports wall sockets, water heater, oven, stove, dishwasher, laundry
 
 Seems complicated, but there is a rationale.  12v is the historic standard on boats and most 12v equipment is most popular and
@@ -99,5 +99,7 @@ panels on a stern arch and another one on the helm roof and that finally got us 
 
 One last point, is that I've found the support we've gotten from the Integrel team very good.  They are always fast to respond to any
 support issue I have, and have visited the boat three times to check the system, install software updates, and revised hardware.
+
+{{< figure src="IMG_1597.jpg" alt="map" caption="A single Integrel generator producing more than 8kw" >}}
 
 {{< figure src="new_horizon_electrical_schematic.jpg" alt="map" caption="New Horizon electrical schematic" >}}

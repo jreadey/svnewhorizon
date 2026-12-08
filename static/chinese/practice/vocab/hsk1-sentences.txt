@@ -1,0 +1,119 @@
+你好	nǐ hǎo	Hello.
+你好吗	nǐ hǎo ma	How are you?
+我很好	wǒ hěn hǎo	I'm very well.
+谢谢你	xièxie nǐ	Thank you.
+不客气	bú kèqi	You're welcome.
+对不起	duìbuqǐ	Sorry.
+没关系	méi guānxi	It's okay.
+再见	zàijiàn	Goodbye.
+请坐	qǐng zuò	Please sit.
+上午好	shàngwǔ hǎo	Good morning.
+你叫什么名字	nǐ jiào shénme míngzi	What is your name?
+他叫什么名字	tā jiào shénme míngzi	What is his name?
+她是我朋友	tā shì wǒ péngyou	She is my friend.
+他是我同学	tā shì wǒ tóngxué	He is my classmate.
+我们是朋友	wǒmen shì péngyou	We are friends.
+我爸爸是老师	wǒ bàba shì lǎoshī	My dad is a teacher.
+我妈妈是医生	wǒ māma shì yīshēng	My mom is a doctor.
+我有一个儿子	wǒ yǒu yí gè érzi	I have a son.
+我有一个女儿	wǒ yǒu yí gè nǚ'ér	I have a daughter.
+先生你好	xiānsheng nǐ hǎo	Hello, sir.
+小姐你好	xiǎojiě nǐ hǎo	Hello, miss.
+他是学生	tā shì xuésheng	He is a student.
+我是老师	wǒ shì lǎoshī	I am a teacher.
+我二十岁	wǒ èrshí suì	I am twenty years old.
+他八岁	tā bā suì	He is eight years old.
+现在几点	xiànzài jǐ diǎn	What time is it now?
+现在是三点	xiànzài shì sān diǎn	It's three o'clock now.
+现在是几月	xiànzài shì jǐ yuè	What month is it now?
+今天几号	jīntiān jǐ hào	What's the date today?
+今天是几月几号	jīntiān shì jǐ yuè jǐ hào	What is today's date?
+明天是星期几	míngtiān shì xīngqī jǐ	What day is tomorrow?
+昨天是星期六	zuótiān shì xīngqī liù	Yesterday was Saturday.
+这是哪一年	zhè shì nǎ yī nián	Which year is this?
+他有七本书	tā yǒu qī běn shū	He has seven books.
+我买四个苹果	wǒ mǎi sì gè píngguǒ	I buy four apples.
+这是九块钱	zhè shì jiǔ kuài qián	This is nine yuan.
+他说零	tā shuō líng	He says zero.
+这个多少钱	zhège duōshao qián	How much is this?
+一二三四五	yī èr sān sì wǔ	One two three four five.
+六七八九十	liù qī bā jiǔ shí	Six seven eight nine ten.
+我爱我的爸爸妈妈	wǒ ài wǒ de bàba māma	I love my dad and mom.
+我家有爸爸妈妈和我	wǒ jiā yǒu bàba māma hé wǒ	My family has dad, mom and me.
+我家有猫	wǒ jiā yǒu māo	My family has a cat.
+我家有狗	wǒ jiā yǒu gǒu	My family has a dog.
+猫和狗	māo hé gǒu	Cat and dog.
+我喜欢喝茶	wǒ xǐhuan hē chá	I like to drink tea.
+我喜欢吃苹果	wǒ xǐhuan chī píngguǒ	I like to eat apples.
+我喜欢吃水果	wǒ xǐhuan chī shuǐguǒ	I like to eat fruit.
+我喜欢吃米饭	wǒ xǐhuan chī mǐfàn	I like to eat rice.
+我喜欢吃菜	wǒ xǐhuan chī cài	I like to eat vegetables.
+我想喝水	wǒ xiǎng hē shuǐ	I want to drink water.
+我们去饭店	wǒmen qù fàndiàn	We're going to the restaurant.
+我在商店买东西	wǒ zài shāngdiàn mǎi dōngxi	I'm buying things at the store.
+我打电话	wǒ dǎ diànhuà	I make a phone call.
+喂你好	wèi, nǐ hǎo	Hello (on the phone).
+我回家	wǒ huí jiā	I'm going home.
+我回学校	wǒ huí xuéxiào	I'm going back to school.
+我住在北京	wǒ zhù zài Běijīng	I live in Beijing.
+我在中国工作	wǒ zài Zhōngguó gōngzuò	I work in China.
+我会说汉语	wǒ huì shuō Hànyǔ	I can speak Chinese.
+我可以看书吗	wǒ kěyǐ kàn shū ma	May I read a book?
+我能看见你	wǒ néng kànjiàn nǐ	I can see you.
+我认识她	wǒ rènshi tā	I know her.
+我想学习汉语	wǒ xiǎng xuéxí Hànyǔ	I want to study Chinese.
+我在学校学习	wǒ zài xuéxiào xuéxí	I study at school.
+我睡觉了	wǒ shuìjiào le	I went to sleep.
+我昨天睡觉	wǒ zuótiān shuìjiào	I slept yesterday.
+我做什么	wǒ zuò shénme	What am I doing?
+你做什么工作	nǐ zuò shénme gōngzuò	What work do you do?
+他在看电视	tā zài kàn diànshì	He's watching TV.
+他在看电影	tā zài kàn diànyǐng	He's watching a movie.
+这是我的电脑	zhè shì wǒ de diànnǎo	This is my computer.
+我坐出租车	wǒ zuò chūzūchē	I take a taxi.
+我坐飞机去北京	wǒ zuò fēijī qù Běijīng	I fly to Beijing.
+他看书	tā kàn shū	He reads a book.
+这是我的衣服	zhè shì wǒ de yīfu	This is my clothing.
+这是我的杯子	zhè shì wǒ de bēizi	This is my cup.
+这是我的椅子	zhè shì wǒ de yǐzi	This is my chair.
+那是你的书	nà shì nǐ de shū	That is your book.
+这些东西是我的	zhèxiē dōngxi shì wǒ de	These things are mine.
+今天天气很好	jīntiān tiānqì hěn hǎo	Today's weather is very good.
+今天很冷	jīntiān hěn lěng	Today is very cold.
+今天很热	jīntiān hěn rè	Today is very hot.
+明天下雨	míngtiān xiàyǔ	It will rain tomorrow.
+上午我在学校	shàngwǔ wǒ zài xuéxiào	In the morning I'm at school.
+下午我在家	xiàwǔ wǒ zài jiā	In the afternoon I'm at home.
+中午我吃米饭	zhōngwǔ wǒ chī mǐfàn	At noon I eat rice.
+前面是学校	qiánmiàn shì xuéxiào	Ahead is the school.
+后面是商店	hòumiàn shì shāngdiàn	Behind is the store.
+你是谁	nǐ shì shéi	Who are you?
+那是什么	nà shì shénme	What is that?
+这是什么东西	zhè shì shénme dōngxi	What is this thing?
+你去哪儿	nǐ qù nǎr	Where are you going?
+你在哪	nǐ zài nǎ	Where are you?
+这个怎么样	zhège zěnmeyàng	How about this one?
+怎么去商店	zěnme qù shāngdiàn	How do I get to the store?
+她很漂亮	tā hěn piàoliang	She is very pretty.
+他很高兴	tā hěn gāoxìng	He is very happy.
+我没有钱	wǒ méiyǒu qián	I don't have money.
+我有一点儿钱	wǒ yǒu yìdiǎnr qián	I have a little money.
+太好了	tài hǎo le	Great!
+都是我的朋友	dōu shì wǒ de péngyou	They're all my friends.
+他在听	tā zài tīng	He is listening.
+这是一个字	zhè shì yí gè zì	This is a character.
+你呢	nǐ ne	And you?
+我的钱很少	wǒ de qián hěn shǎo	My money is very little.
+他的朋友很多	tā de péngyou hěn duō	He has many friends.
+你什么时候回家	nǐ shénme shíhou huí jiā	When are you going home?
+你来我家	nǐ lái wǒ jiā	Come to my home.
+他开飞机	tā kāi fēijī	He flies an airplane.
+东西在家里	dōngxi zài jiā lǐ	The thing is at home.
+他是中国人	tā shì Zhōngguó rén	He is Chinese.
+书在椅子上	shū zài yǐzi shàng	The book is on the chair.
+猫在椅子下	māo zài yǐzi xià	The cat is under the chair.
+我想去医院	wǒ xiǎng qù yīyuàn	I want to go to the hospital.
+我五分钟回来	wǒ wǔ fēnzhōng huílai	I'll be back in five minutes.
+这个很大	zhège hěn dà	This one is very big.
+这个很小	zhège hěn xiǎo	This one is very small.
+他读书	tā dú shū	He reads a book.

@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character Practice</title>
+<style>
+  :root{
+    --bg:#faf8f5; --fg:#2b2622; --muted:#6b6258; --card:#ffffff;
+    --border:#e2dcd3; --accent:#a8763e;
+    --red:#e05c4b; --red-fg:#ffffff;
+    --blue:#3f7cc9; --blue-fg:#ffffff;
+    --green:#4c9a5b; --green-fg:#ffffff;
+    --cell-bg:#f1ece4; --cell-fg:#2b2622;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1c1a17; --fg:#eee8df; --muted:#a69a8c; --card:#262320;
+      --border:#3a352e; --accent:#d4a46a;
+      --cell-bg:#302c27; --cell-fg:#eee8df;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    display:flex; justify-content:center; padding:2rem 1rem 4rem;
+  }
+  .wrap{width:100%; max-width:560px;}
+  .top{display:flex; justify-content:space-between; align-items:baseline; margin-bottom:1.25rem;}
+  .top a{color:var(--muted); text-decoration:none; font-size:.9rem;}
+  .top a:hover{text-decoration:underline;}
+  .audio-toggle{
+    border:1px solid var(--border); background:var(--card); color:var(--fg);
+    border-radius:8px; width:2.2rem; height:2.2rem; font-size:1.1rem; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .audio-toggle.off{color:var(--muted); opacity:.6;}
+  h1{font-size:1.3rem; margin:0;}
+  .level{color:var(--accent); font-weight:600;}
+  .progress{color:var(--muted); font-size:.85rem; margin-bottom:1.25rem;}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:12px;
+    padding:1.25rem; margin-bottom:1.25rem; text-align:center;
+  }
+  .pinyin{font-size:1.4rem; font-weight:600;}
+  .english{color:var(--muted); margin-top:.25rem;}
+  .grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem;
+    margin-bottom:1.25rem;
+  }
+  .cell{
+    aspect-ratio:1/1; font-size:clamp(2.2rem,11vw,3.4rem); line-height:1; border-radius:10px; border:1px solid var(--border);
+    background:var(--cell-bg); color:var(--cell-fg); cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    transition:transform .08s ease, background .15s ease, color .15s ease;
+  }
+  .cell:active{transform:scale(0.95);}
+  .cell:disabled{cursor:default;}
+  .cell.red{background:var(--red); color:var(--red-fg); border-color:var(--red);}
+  .cell.blue{background:var(--blue); color:var(--blue-fg); border-color:var(--blue);}
+  .cell.green{background:var(--green); color:var(--green-fg); border-color:var(--green);}
+  .answer{
+    min-height:3.2rem; border:1px dashed var(--border); border-radius:10px;
+    display:flex; align-items:center; justify-content:center; gap:.5rem;
+    font-size:1.6rem; letter-spacing:.2rem; color:var(--accent);
+  }
+  .answer .slot{color:var(--muted); font-size:1.2rem;}
+  .msg{text-align:center; min-height:1.4rem; margin-top:.75rem; font-size:.95rem; color:var(--muted);}
+  .msg.good{color:var(--green);}
+  .complete{text-align:center;}
+  .complete button{
+    margin-top:1rem; padding:.6rem 1.2rem; border-radius:8px; border:1px solid var(--accent);
+    background:var(--accent); color:#fff; font-size:1rem; cursor:pointer;
+  }
+  .error{color:var(--red); text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="../">&larr; 汉语</a>
+    <h1>Character Practice <span class="level" id="levelLabel"></span></h1>
+    <button id="audioToggle" class="audio-toggle" type="button" title="Toggle word pronunciation"></button>
+  </div>
+  <div class="progress" id="progress"></div>
+  <div id="game"></div>
+</div>
+
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var level = (params.get('hsk') || 'HSK1').toUpperCase();
+  var vocabFile = 'vocab/' + level.toLowerCase() + '.txt';
+
+  var gameEl = document.getElementById('game');
+  var progressEl = document.getElementById('progress');
+  document.getElementById('levelLabel').textContent = level;
+
+  var speechSupported = 'speechSynthesis' in window;
+  var audioToggleEl = document.getElementById('audioToggle');
+  var audioEnabled = speechSupported;
+  try{
+    var stored = localStorage.getItem('hanzi-practice-audio');
+    if(stored !== null) audioEnabled = stored === 'on';
+  }catch(e){}
+
+  var chineseVoice = null;
+  function cacheChineseVoice(){
+    if(!speechSupported) return;
+    var voices = window.speechSynthesis.getVoices();
+    chineseVoice = voices.find(function(v){return /^zh/i.test(v.lang);}) || null;
+  }
+  if(speechSupported){
+    cacheChineseVoice();
+    window.speechSynthesis.onvoiceschanged = cacheChineseVoice;
+  }
+
+  function speak(text){
+    if(!speechSupported || !audioEnabled) return;
+    window.speechSynthesis.cancel();
+    var utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'zh-CN';
+    if(chineseVoice) utter.voice = chineseVoice;
+    window.speechSynthesis.speak(utter);
+  }
+
+  function renderAudioToggle(){
+    if(!audioToggleEl) return;
+    if(!speechSupported){
+      audioToggleEl.style.display = 'none';
+      return;
+    }
+    audioToggleEl.textContent = audioEnabled ? '🔊' : '🔇';
+    audioToggleEl.classList.toggle('off', !audioEnabled);
+  }
+  renderAudioToggle();
+
+  if(audioToggleEl){
+    audioToggleEl.addEventListener('click', function(){
+      audioEnabled = !audioEnabled;
+      try{ localStorage.setItem('hanzi-practice-audio', audioEnabled ? 'on' : 'off'); }catch(e){}
+      renderAudioToggle();
+      if(audioEnabled && current){
+        speak(current.hanzi);
+      } else if(speechSupported){
+        window.speechSynthesis.cancel();
+      }
+    });
+  }
+
+  var words = [];
+  var allChars = [];
+  var queue = [];
+  var total = 0;
+  var done = 0;
+  var wrongCount = 0;
+
+  var current, targetChars, pointer, gridState, cellEls, answerChars;
+
+  fetch(vocabFile).then(function(res){
+    if(!res.ok) throw new Error('missing');
+    return res.text();
+  }).then(function(text){
+    words = text.split('\n').map(function(l){return l.trim();}).filter(Boolean).map(function(line){
+      var parts = line.split('\t');
+      return {hanzi: parts[0], pinyin: parts[1], english: parts[2]};
+    });
+    if(words.length === 0) throw new Error('empty');
+    allChars = Array.from(new Set(words.reduce(function(acc,w){return acc.concat(w.hanzi.split(''));},[])));
+    queue = shuffle(words.slice());
+    total = queue.length;
+    done = 0;
+    nextWord();
+  }).catch(function(){
+    gameEl.innerHTML = '<p class="error">Couldn\'t load vocab list for ' + level + '. Expected a file at ' + vocabFile + '.</p>';
+  });
+
+  function shuffle(arr){
+    for(var i=arr.length-1;i>0;i--){
+      var j = Math.floor(Math.random()*(i+1));
+      var t = arr[i]; arr[i]=arr[j]; arr[j]=t;
+    }
+    return arr;
+  }
+
+  function updateProgress(){
+    progressEl.textContent = 'Word ' + Math.min(done+1,total) + ' of ' + total +
+      '  ·  Wrong clicks: ' + wrongCount;
+  }
+
+  function nextWord(){
+    if(queue.length === 0){ showComplete(); return; }
+    current = queue.shift();
+    pointer = 0;
+    targetChars = current.hanzi.split('');
+    answerChars = [];
+    updateProgress();
+    buildGrid();
+    render();
+    speak(current.hanzi);
+  }
+
+  function buildGrid(){
+    var needed = targetChars.length;
+    var cells = new Array(9).fill(null);
+    var positions = shuffle([0,1,2,3,4,5,6,7,8]);
+    var targetPositions = positions.slice(0, Math.min(needed,9));
+    targetPositions.forEach(function(pos, idx){
+      cells[pos] = {char: targetChars[idx], locked:false, state:null};
+    });
+    var targetSet = new Set(targetChars);
+    var pool = shuffle(allChars.filter(function(c){return !targetSet.has(c);}));
+    var p = pool.slice();
+    for(var i=0;i<9;i++){
+      if(!cells[i]){
+        if(p.length === 0) p = pool.slice().length ? shuffle(pool.slice()) : ['?'];
+        var ch = p.pop();
+        cells[i] = {char: ch, locked:false, state:null};
+      }
+    }
+    gridState = cells;
+  }
+
+  function render(){
+    var html = '';
+    html += '<div class="card"><div class="pinyin">' + escapeHtml(current.pinyin) + '</div>';
+    html += '<div class="english">' + escapeHtml(current.english) + '</div></div>';
+    html += '<div class="grid" id="grid"></div>';
+    html += '<div class="answer" id="answer"></div>';
+    html += '<div class="msg" id="msg"></div>';
+    gameEl.innerHTML = html;
+
+    var gridEl = document.getElementById('grid');
+    cellEls = gridState.map(function(cell, i){
+      var btn = document.createElement('button');
+      btn.className = 'cell';
+      btn.textContent = cell.char;
+      btn.addEventListener('click', function(){ onCellClick(i); });
+      gridEl.appendChild(btn);
+      return btn;
+    });
+    renderAnswer();
+  }
+
+  function renderAnswer(){
+    var el = document.getElementById('answer');
+    if(!el) return;
+    var out = '';
+    for(var i=0;i<targetChars.length;i++){
+      out += i < answerChars.length ? answerChars[i] : '<span class="slot">_</span>';
+    }
+    el.innerHTML = out;
+  }
+
+  function setMsg(text, good){
+    var m = document.getElementById('msg');
+    if(!m) return;
+    m.textContent = text || '';
+    m.className = 'msg' + (good ? ' good' : '');
+  }
+
+  function onCellClick(i){
+    var cell = gridState[i];
+    if(cell.locked) return;
+    var el = cellEls[i];
+
+    if(cell.char === targetChars[pointer]){
+      cell.locked = true;
+      el.classList.remove('blue','red');
+      el.classList.add('green');
+      el.disabled = true;
+      answerChars.push(cell.char);
+      pointer++;
+      renderAnswer();
+      if(pointer === targetChars.length){
+        setMsg('Correct! ' + current.hanzi + ' — ' + current.english, true);
+        done++;
+        setTimeout(nextWord, 900);
+      } else {
+        setMsg('');
+      }
+    } else if(targetChars.indexOf(cell.char) !== -1){
+      el.classList.remove('red');
+      el.classList.add('blue');
+      wrongCount++;
+      updateProgress();
+      setMsg('That character is in the word, but not next.');
+    } else {
+      cell.locked = true;
+      el.classList.remove('blue');
+      el.classList.add('red');
+      el.disabled = true;
+      wrongCount++;
+      updateProgress();
+      setMsg('Not part of this word.');
+    }
+  }
+
+  function showComplete(){
+    progressEl.textContent = 'Done — ' + total + ' of ' + total +
+      '  ·  Wrong clicks: ' + wrongCount;
+    gameEl.innerHTML = '<div class="complete"><p>You reviewed every word in ' + level + '.</p>' +
+      '<p>Total wrong clicks: ' + wrongCount + '</p>' +
+      '<button id="restart">Practice again</button></div>';
+    document.getElementById('restart').addEventListener('click', function(){
+      location.reload();
+    });
+  }
+
+  function escapeHtml(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+})();
+</script>
+</body>
+</html>
